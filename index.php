@@ -33,6 +33,17 @@ if (isset($koneksi) && $koneksi) {
     }
 }
 
+$daftarProgramPendidikan = [];
+if (isset($koneksi) && $koneksi) {
+    $cekTabelProgram = mysqli_query($koneksi, "SHOW TABLES LIKE 'tb_program_pendidikan'");
+    if ($cekTabelProgram && mysqli_num_rows($cekTabelProgram) > 0) {
+        $queryProgram = mysqli_query($koneksi, "SELECT id, judul, deskripsi, foto FROM tb_program_pendidikan ORDER BY urutan ASC, id ASC");
+        if ($queryProgram) {
+            while ($barisProgram = mysqli_fetch_assoc($queryProgram)) $daftarProgramPendidikan[] = $barisProgram;
+        }
+    }
+}
+
 $daftarFasilitas = [];
 if (isset($koneksi) && $koneksi) {
     $cekTabelFasilitas = mysqli_query($koneksi, "SHOW TABLES LIKE 'tb_fasilitas'");
@@ -1238,6 +1249,8 @@ body {
     .profil-eyebrow{font-size:19px;letter-spacing:.3px;padding-bottom:8px}
     .profil-eyebrow::after{width:48px;height:3px}
 }
+
+.program-pendidikan-photo{display:block;width:100%;height:190px;object-fit:cover;border-radius:14px;margin-bottom:18px}
 </style>
 <style>
 .media-belajar-section {
@@ -1752,31 +1765,28 @@ body {
 </div>
 
 <div class="row g-4">
-
+<?php
+$programDefault = [
+ ["judul"=>"Pembelajaran di Kelas","deskripsi"=>"Kegiatan pembelajaran sesuai kurikulum yang diterapkan sekolah.","ikon"=>"bi-journal-text"],
+ ["judul"=>"Pengembangan Potensi","deskripsi"=>"Mengembangkan kemampuan, kreativitas, dan kemandirian siswa.","ikon"=>"bi-lightbulb-fill"],
+ ["judul"=>"Pendidikan Karakter","deskripsi"=>"Membiasakan sikap disiplin, tanggung jawab, santun, dan peduli.","ikon"=>"bi-heart-fill"]
+];
+$programTampil = !empty($daftarProgramPendidikan) ? $daftarProgramPendidikan : $programDefault;
+foreach ($programTampil as $program):
+ $fotoProgram = $program["foto"] ?? "";
+?>
 <div class="col-md-4">
-<div class="info-card">
-    <div class="feature-icon"><i class="bi bi-journal-text"></i></div>
-    <h5>Pembelajaran di Kelas</h5>
-    <p>Kegiatan pembelajaran sesuai kurikulum yang diterapkan sekolah.</p>
+ <div class="info-card h-100">
+  <?php if ($fotoProgram && is_file(__DIR__ . "/" . $fotoProgram)): ?>
+   <img src="<?= aman($fotoProgram) ?>" alt="<?= aman($program["judul"]) ?>" class="program-pendidikan-photo" loading="lazy">
+  <?php else: ?>
+   <div class="feature-icon"><i class="bi <?= aman($program["ikon"] ?? "bi-mortarboard-fill") ?>"></i></div>
+  <?php endif; ?>
+  <h5><?= aman($program["judul"]) ?></h5>
+  <p><?= aman($program["deskripsi"]) ?></p>
+ </div>
 </div>
-</div>
-
-<div class="col-md-4">
-<div class="info-card">
-    <div class="feature-icon"><i class="bi bi-lightbulb-fill"></i></div>
-    <h5>Pengembangan Potensi</h5>
-    <p>Mengembangkan kemampuan, kreativitas, dan kemandirian siswa.</p>
-</div>
-</div>
-
-<div class="col-md-4">
-<div class="info-card">
-    <div class="feature-icon"><i class="bi bi-heart-fill"></i></div>
-    <h5>Pendidikan Karakter</h5>
-    <p>Membiasakan sikap disiplin, tanggung jawab, santun, dan peduli.</p>
-</div>
-</div>
-
+<?php endforeach; ?>
 </div>
 </div>
 </section>
