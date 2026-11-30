@@ -37,9 +37,19 @@ $daftarProgramPendidikan = [];
 if (isset($koneksi) && $koneksi) {
     $cekTabelProgram = mysqli_query($koneksi, "SHOW TABLES LIKE 'tb_program_pendidikan'");
     if ($cekTabelProgram && mysqli_num_rows($cekTabelProgram) > 0) {
-        $queryProgram = mysqli_query($koneksi, "SELECT id, judul, deskripsi, foto FROM tb_program_pendidikan ORDER BY urutan ASC, id ASC");
+        $queryProgram = mysqli_query($koneksi, "SELECT id, judul, deskripsi, foto, urutan FROM tb_program_pendidikan ORDER BY urutan ASC, id ASC");
         if ($queryProgram) {
-            while ($barisProgram = mysqli_fetch_assoc($queryProgram)) $daftarProgramPendidikan[] = $barisProgram;
+            $kelompokProgram = [];
+            while ($barisProgram = mysqli_fetch_assoc($queryProgram)) {
+                $kunciProgram = function_exists("mb_strtolower") ? mb_strtolower(trim($barisProgram["judul"]), "UTF-8") : strtolower(trim($barisProgram["judul"]));
+                if (!isset($kelompokProgram[$kunciProgram])) {
+                    $kelompokProgram[$kunciProgram] = $barisProgram;
+                    $kelompokProgram[$kunciProgram]["foto"] = [];
+                }
+                if (!empty($barisProgram["foto"])) $kelompokProgram[$kunciProgram]["foto"][] = $barisProgram["foto"];
+                if (empty($kelompokProgram[$kunciProgram]["deskripsi"]) && !empty($barisProgram["deskripsi"])) $kelompokProgram[$kunciProgram]["deskripsi"] = $barisProgram["deskripsi"];
+            }
+            $daftarProgramPendidikan = array_values($kelompokProgram);
         }
     }
 }
@@ -1251,6 +1261,8 @@ body {
 }
 
 .program-pendidikan-photo{display:block;width:100%;height:190px;object-fit:cover;border-radius:14px;margin-bottom:18px}
+
+.program-pendidikan-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:18px}.program-pendidikan-gallery .program-pendidikan-photo{height:145px;margin:0}.program-pendidikan-gallery .program-pendidikan-photo:only-child{grid-column:1/-1;height:190px}
 </style>
 <style>
 .media-belajar-section {
@@ -1777,8 +1789,12 @@ foreach ($programTampil as $program):
 ?>
 <div class="col-md-4">
  <div class="info-card h-100">
-  <?php if ($fotoProgram && is_file(__DIR__ . "/" . $fotoProgram)): ?>
-   <img src="<?= aman($fotoProgram) ?>" alt="<?= aman($program["judul"]) ?>" class="program-pendidikan-photo" loading="lazy">
+  <?php if (!empty($program["foto"]) && is_array($program["foto"])): ?>
+   <div class="program-pendidikan-gallery">
+    <?php foreach ($program["foto"] as $fotoProgram): if ($fotoProgram && is_file(__DIR__ . "/" . $fotoProgram)): ?>
+     <img src="<?= aman($fotoProgram) ?>" alt="<?= aman($program["judul"]) ?>" class="program-pendidikan-photo" loading="lazy">
+    <?php endif; endforeach; ?>
+   </div>
   <?php else: ?>
    <div class="feature-icon"><i class="bi <?= aman($program["ikon"] ?? "bi-mortarboard-fill") ?>"></i></div>
   <?php endif; ?>
