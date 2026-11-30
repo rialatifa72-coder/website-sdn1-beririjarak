@@ -182,16 +182,17 @@ body {
 
 .navbar-brand {
     color: white !important;
-    font-weight: 800;
+    font-weight: 700;
+    font-size: 14px;
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 8px;
     text-decoration: none;
 }
 
 .logo-sekolah {
-    width: 58px;
-    height: 58px;
+    width: 46px;
+    height: 46px;
     object-fit: contain;
     background: white;
     border: 2px solid rgba(255,255,255,.85);
@@ -203,12 +204,17 @@ body {
 .brand-text {
     display: flex;
     flex-direction: column;
-    line-height: 1.25;
+    line-height: 1.2;
+}
+
+.brand-text strong {
+    font-size: 14px;
+    font-weight: 700;
 }
 
 .brand-text small {
     display: block;
-    font-size: 11px;
+    font-size: 9px;
     font-weight: 400;
 }
 
