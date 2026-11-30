@@ -158,6 +158,11 @@ body {
     font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
     color: var(--teks);
     margin: 0;
+    background:
+        radial-gradient(ellipse at 8% 12%, rgba(117, 166, 205, .13), transparent 30%),
+        radial-gradient(ellipse at 92% 38%, rgba(160, 190, 215, .14), transparent 32%),
+        linear-gradient(135deg, #f8fbff 0%, #eef4f9 48%, #f9fbfd 100%);
+    background-attachment: fixed;
 }
 
 /* NAVBAR DIBERI Z-INDEX TINGGI AGAR TIDAK TERTUTUP ELEMEN LAIN */
@@ -422,7 +427,9 @@ body {
 }
 
 .section-light {
-    background: #f5f8fd;
+    background:
+        radial-gradient(circle at 10% 20%, rgba(112, 157, 193, .10), transparent 25%),
+        linear-gradient(135deg, #edf4fa 0%, #f7fafd 55%, #eaf1f7 100%);
 }
 
 .section-title {
