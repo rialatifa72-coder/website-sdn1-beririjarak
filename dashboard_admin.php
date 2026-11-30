@@ -282,7 +282,6 @@ body{margin:0;font-family:'Segoe UI',Tahoma,sans-serif;background:var(--bg);colo
         <?php if ($page === "beranda"): ?>
             <div class="dashboard-heading">
                 <div class="dashboard-heading-icon"><i class="bi bi-speedometer2"></i></div>
-                <div><h2 class="h4 fw-bold mb-1">Ringkasan Pengelolaan Sekolah</h2><p class="text-muted mb-0">Pantau dan kelola informasi, data, serta konten website SDN Negeri 1 Beririjarak melalui halaman administrator.</p></div>
             </div>
             <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
                 <?php foreach ([["bi-people","Data Guru","tb_guru"],["bi-mortarboard","Data Siswa","tb_siswa"],["bi-award","Prestasi Sekolah","tb_berita"],["bi-images","Galeri Foto","tb_galeri"],["bi-trophy","Ekstrakurikuler","tb_ekstrakurikuler"],["bi-building","Fasilitas Sekolah","tb_fasilitas"]] as $item): $total=jumlahData($koneksi,$item[2]); ?>
