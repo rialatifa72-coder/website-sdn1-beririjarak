@@ -1194,6 +1194,50 @@ body {
 .contact-note{color:#8793a3;font-size:12px}
 @media(max-width:575px){.contact-info-card,.contact-form-card{padding:23px 19px}}
 
+/* Gaya baru judul Profil Sekolah */
+.profil-eyebrow{
+    display:inline-flex;
+    align-items:center;
+    margin:0 0 20px;
+    padding:0 0 9px;
+    color:#173b63;
+    background:transparent;
+    border:0;
+    border-radius:0;
+    box-shadow:none;
+    font-family:"Plus Jakarta Sans",sans-serif;
+    font-size:clamp(20px,2.2vw,25px);
+    font-weight:800;
+    letter-spacing:.6px;
+    line-height:1.25;
+    position:relative;
+}
+.profil-eyebrow::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:0;
+    width:58px;
+    height:4px;
+    border-radius:5px;
+    background:linear-gradient(90deg,#1265d8,#70b5ff);
+}
+.profil-eyebrow-animate strong{display:inline-flex;align-items:center;white-space:pre}
+.profil-eyebrow-animate strong span{
+    display:inline-block;
+    width:auto;
+    height:auto;
+    background:transparent;
+    border-radius:0;
+    color:inherit;
+    font-size:inherit;
+    line-height:inherit;
+}
+.profil-eyebrow-animate strong span.letter-space{width:10px}
+@media(max-width:575px){
+    .profil-eyebrow{font-size:19px;letter-spacing:.3px;padding-bottom:8px}
+    .profil-eyebrow::after{width:48px;height:3px}
+}
 </style>
 <style>
 .media-belajar-section {
