@@ -1421,6 +1421,92 @@ body {
 #visi-misi .vm-mission-card p{font-size:14px;line-height:1.8;color:#687b8e}
 @media(max-width:576px){#visi-misi .vm-mission-card{padding:21px;gap:14px}#visi-misi .vm-mission-icon{width:48px;height:48px;min-width:48px;border-radius:15px;font-size:20px}}
 
+
+/* Bentuk baru: panel visi geometris dan kartu misi modern */
+#visi-misi .vm-vision{
+    border-radius:12px 46px 12px 46px;
+    padding:clamp(30px,5vw,58px);
+    border:0;
+    box-shadow:0 24px 55px rgba(15,48,76,.22);
+    isolation:isolate;
+}
+#visi-misi .vm-vision::before{
+    content:"";
+    position:absolute;
+    z-index:-1;
+    width:260px;height:260px;
+    right:-72px;top:-100px;
+    border:1px solid rgba(255,255,255,.22);
+    border-radius:42% 58% 65% 35% / 40% 40% 60% 60%;
+    transform:rotate(28deg);
+    box-shadow:0 0 0 22px rgba(255,255,255,.035),0 0 0 46px rgba(255,255,255,.025);
+}
+#visi-misi .vm-vision::after{
+    right:24px;bottom:-24px;
+    font-size:clamp(76px,13vw,158px);
+    letter-spacing:-8px;
+    transform:rotate(-8deg);
+}
+#visi-misi .vm-eyebrow{
+    border-radius:8px 20px 8px 20px;
+    padding:9px 16px;
+}
+#visi-misi .vm-vision h3{
+    max-width:760px;
+    margin-top:22px;
+    font-size:clamp(32px,5vw,48px);
+}
+#visi-misi .vm-values{max-width:900px;gap:12px}
+#visi-misi .vm-value{
+    border-radius:10px 18px 10px 18px;
+    padding:12px 17px;
+}
+#visi-misi .vm-mission-heading{
+    position:relative;
+    margin-top:64px;
+    margin-bottom:30px;
+}
+#visi-misi .vm-mission-heading h3{
+    padding:12px 24px;
+    border-radius:12px 26px 12px 26px;
+    background:#e8f0f7;
+    box-shadow:0 7px 18px rgba(31,73,105,.08);
+}
+#visi-misi .vm-mission-card{
+    min-height:158px;
+    align-items:flex-start;
+    padding:26px 24px 26px 28px;
+    border-radius:10px 28px 10px 28px;
+    background:linear-gradient(145deg,#fff 0%,#f4f8fc 100%);
+    box-shadow:0 12px 28px rgba(24,58,86,.08);
+    transition:transform .3s ease,box-shadow .3s ease,border-radius .3s ease;
+}
+#visi-misi .vm-mission-card::before{
+    width:6px;
+    inset:16px auto 16px 0;
+    border-radius:0 8px 8px 0;
+}
+#visi-misi .vm-mission-card:hover{
+    transform:translateY(-8px);
+    border-radius:28px 10px 28px 10px;
+    box-shadow:0 20px 38px rgba(24,58,86,.14);
+}
+#visi-misi .vm-mission-icon{
+    position:relative;
+    width:60px;height:60px;min-width:60px;
+    border-radius:18px 8px 18px 8px;
+    transform:rotate(-4deg);
+    box-shadow:0 9px 20px rgba(49,95,131,.2);
+}
+#visi-misi .vm-mission-icon i{transform:rotate(4deg)}
+#visi-misi .vm-mission-card h5{font-size:17px;margin-top:3px}
+@media(max-width:576px){
+    #visi-misi .vm-vision{border-radius:10px 30px 10px 30px}
+    #visi-misi .vm-mission-card{min-height:0;padding:22px 18px 22px 22px}
+    #visi-misi .vm-mission-icon{width:50px;height:50px;min-width:50px}
+    #visi-misi .vm-mission-heading h3{padding:10px 16px}
+}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
