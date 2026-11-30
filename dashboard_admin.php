@@ -145,13 +145,13 @@ function jumlahData($koneksi, $table) {
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
 <style>
-:root{--navy:#18324f;--blue:#315f86;--sidebar:#263f56;--bg:#f4f6f8}
+:root{--navy:#23496b;--blue:#4b83b2;--sidebar:#527da3;--bg:#f5f8fb}
 *{box-sizing:border-box}
 body{margin:0;font-family:'Segoe UI',Tahoma,sans-serif;background:var(--bg);color:#26364a}
 .wrapper{display:flex;min-height:100vh}
-#sidebar{width:250px;min-width:250px;background:linear-gradient(180deg,#263f56 0%,#1d3348 100%);color:#fff;transition:.25s;box-shadow:4px 0 18px rgba(20,42,62,.10)}
+#sidebar{width:250px;min-width:250px;background:linear-gradient(180deg,#638fb5 0%,#456f96 100%);color:#fff;transition:.25s;box-shadow:4px 0 18px rgba(20,42,62,.10)}
 #sidebar.collapsed{margin-left:-250px}
-.sidebar-header{padding:18px 16px;background:linear-gradient(110deg,#172d43,#31536d);font-size:15px;font-weight:700;border-bottom:1px solid rgba(255,255,255,.12)}
+.sidebar-header{padding:18px 16px;background:linear-gradient(110deg,#3e668b,#719bc0);font-size:15px;font-weight:700;border-bottom:1px solid rgba(255,255,255,.22)}
 .sidebar-brand{display:flex;align-items:center;gap:12px;min-height:54px}
 .sidebar-brand-logo{width:48px;height:48px;min-width:48px;object-fit:contain;background:#fff;border-radius:12px;padding:4px;box-shadow:0 3px 10px rgba(0,0,0,.16)}
 .sidebar-brand-text{display:block;line-height:1.3;letter-spacing:.35px}
@@ -161,7 +161,7 @@ body{margin:0;font-family:'Segoe UI',Tahoma,sans-serif;background:var(--bg);colo
 .sidebar-menu a:hover,.sidebar-menu li.active a{background:rgba(216,198,154,.14);color:#fff}
 .sidebar-menu li.active a{border-left:4px solid #d8c69a;padding-left:16px}
 #content{flex:1;min-width:0}
-.topbar{height:64px;background:linear-gradient(100deg,#e7eef4,#d4e1eb);color:#20364a;display:flex;align-items:center;justify-content:space-between;padding:0 24px;border-bottom:1px solid #c5d3df;box-shadow:0 3px 12px rgba(32,54,74,.07)}
+.topbar{height:64px;background:linear-gradient(100deg,#f4f9fd,#e5f1fa);color:#23496b;display:flex;align-items:center;justify-content:space-between;padding:0 24px;border-bottom:1px solid #c8ddeb;box-shadow:0 3px 12px rgba(32,54,74,.07)}
 .toggle-btn{border:0;background:transparent;color:#fff;font-size:24px}
 .main-container{padding:28px}
 .breadcrumb-text{font-size:14px;color:#718096;margin-bottom:22px}
