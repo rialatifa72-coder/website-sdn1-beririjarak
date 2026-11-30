@@ -145,23 +145,23 @@ function jumlahData($koneksi, $table) {
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
 <style>
-:root{--navy:#082b59;--blue:#0d6efd;--sidebar:#174b82;--bg:#f4f7fb}
+:root{--navy:#18324f;--blue:#315f86;--sidebar:#263f56;--bg:#f4f6f8}
 *{box-sizing:border-box}
 body{margin:0;font-family:'Segoe UI',Tahoma,sans-serif;background:var(--bg);color:#26364a}
 .wrapper{display:flex;min-height:100vh}
-#sidebar{width:250px;min-width:250px;background:var(--sidebar);color:#fff;transition:.25s}
+#sidebar{width:250px;min-width:250px;background:linear-gradient(180deg,#263f56 0%,#1d3348 100%);color:#fff;transition:.25s;box-shadow:4px 0 18px rgba(20,42,62,.10)}
 #sidebar.collapsed{margin-left:-250px}
-.sidebar-header{padding:18px 16px;background:var(--navy);font-size:15px;font-weight:700}
+.sidebar-header{padding:18px 16px;background:linear-gradient(110deg,#172d43,#31536d);font-size:15px;font-weight:700;border-bottom:1px solid rgba(255,255,255,.12)}
 .sidebar-brand{display:flex;align-items:center;gap:12px;min-height:54px}
 .sidebar-brand-logo{width:48px;height:48px;min-width:48px;object-fit:contain;background:#fff;border-radius:12px;padding:4px;box-shadow:0 3px 10px rgba(0,0,0,.16)}
 .sidebar-brand-text{display:block;line-height:1.3;letter-spacing:.35px}
-.sidebar-brand-text small{display:block;margin-top:4px;font-size:10px;font-weight:500;letter-spacing:1px;color:#cfe2ff}
+.sidebar-brand-text small{display:block;margin-top:4px;font-size:10px;font-weight:600;letter-spacing:1px;color:#d8c69a}
 .sidebar-menu{list-style:none;padding:12px 0;margin:0}
-.sidebar-menu a{display:flex;align-items:center;gap:12px;padding:13px 20px;color:#e5efff;text-decoration:none;font-size:14px}
-.sidebar-menu a:hover,.sidebar-menu li.active a{background:#0d3765;color:#fff}
-.sidebar-menu li.active a{border-left:4px solid #8fc1ff;padding-left:16px}
+.sidebar-menu a{display:flex;align-items:center;gap:12px;padding:13px 20px;color:#e7edf2;text-decoration:none;font-size:14px;transition:background .2s ease,color .2s ease,padding .2s ease}
+.sidebar-menu a:hover,.sidebar-menu li.active a{background:rgba(216,198,154,.14);color:#fff}
+.sidebar-menu li.active a{border-left:4px solid #d8c69a;padding-left:16px}
 #content{flex:1;min-width:0}
-.topbar{height:64px;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 24px}
+.topbar{height:64px;background:linear-gradient(100deg,#172d43,#31536d);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 24px}
 .toggle-btn{border:0;background:transparent;color:#fff;font-size:24px}
 .main-container{padding:28px}
 .breadcrumb-text{font-size:14px;color:#718096;margin-bottom:22px}
