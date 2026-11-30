@@ -187,6 +187,7 @@ body {
     display: flex;
     align-items: center;
     gap: 8px;
+    margin-left: -8px;
     text-decoration: none;
 }
 
