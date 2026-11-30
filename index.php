@@ -1422,60 +1422,55 @@ body {
 @media(max-width:576px){#visi-misi .vm-mission-card{padding:21px;gap:14px}#visi-misi .vm-mission-icon{width:48px;height:48px;min-width:48px;border-radius:15px;font-size:20px}}
 
 
-/* Desain visi-misi: gaya editorial modern dan elegan */
-#visi-misi{background:linear-gradient(180deg,#f7fafd 0%,#fff 100%)}
+/* Desain visi-misi terbuka tanpa panel atau kotak besar */
+#visi-misi{background:linear-gradient(180deg,#f8fbfd 0%,#fff 100%)}
 #visi-misi .vm-vision{
-    position:relative;display:block;overflow:hidden;
-    padding:clamp(28px,5vw,54px);
-    color:#203c55;background:#fff;
-    border:1px solid #e3ebf2;border-radius:22px;
-    box-shadow:0 18px 48px rgba(23,59,91,.09);
+    position:relative;display:block;overflow:visible;
+    padding:18px 0 30px;text-align:left;color:#203c55;
+    background:transparent;border:0;border-radius:0;box-shadow:none;
 }
 #visi-misi .vm-vision::before{
-    content:"";position:absolute;left:0;top:0;bottom:0;width:9px;
-    background:linear-gradient(180deg,#173b5b,#6d96b4);
+    content:"";display:block;width:68px;height:5px;margin:0 0 22px;
+    background:linear-gradient(90deg,#173b5b,#86a9c3);border-radius:5px;
 }
-#visi-misi .vm-vision::after{
-    content:"VISI";position:absolute;right:22px;top:10px;
-    color:rgba(23,59,91,.045);font-size:clamp(70px,12vw,140px);
-    font-weight:800;letter-spacing:5px;line-height:1;pointer-events:none;
-}
-#visi-misi .vm-vision-content{position:relative;z-index:1;max-width:100%;margin:0}
+#visi-misi .vm-vision::after{content:none}
+#visi-misi .vm-vision-content{position:relative;z-index:1;max-width:900px;margin:0}
 #visi-misi .vm-eyebrow{
-    display:inline-flex;align-items:center;gap:9px;
-    padding:8px 14px;color:#315f83;background:#edf4f9;
-    border:1px solid #dce8f1;border-radius:7px;
-    font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;
+    display:inline-flex;align-items:center;gap:9px;padding:0;
+    color:#52728d;background:transparent;border:0;border-radius:0;
+    font-size:13px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase;
 }
 #visi-misi .vm-vision h3{
-    max-width:760px;margin:22px 0 12px;color:#173b5b;
-    font-size:clamp(30px,4.5vw,46px);font-weight:800;line-height:1.2;
+    max-width:760px;margin:13px 0 14px;color:#173b5b;
+    font-size:clamp(32px,4.5vw,48px);font-weight:800;line-height:1.2;
 }
-#visi-misi .vm-vision p{max-width:820px;color:#667b8d;font-size:16px;line-height:1.9}
-#visi-misi .vm-values{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 0}
+#visi-misi .vm-vision p{max-width:820px;color:#667b8d;font-size:17px;line-height:1.9}
+#visi-misi .vm-values{display:flex;flex-wrap:wrap;gap:10px;margin:23px 0 0}
 #visi-misi .vm-value{
-    display:inline-flex;align-items:center;gap:8px;
-    padding:10px 15px;color:#315f83;background:#f5f8fb;
-    border:1px solid #dfe8ef;border-radius:9px;
-    font-size:13px;font-weight:700;transition:all .22s ease;
+    display:inline-flex;align-items:center;gap:8px;padding:10px 15px;
+    color:#315f83;background:transparent;border:1px solid #d7e2eb;
+    border-radius:7px;font-size:13px;font-weight:700;transition:all .22s ease;
 }
 #visi-misi .vm-value:hover,#visi-misi .vm-value-button.active{
     color:#fff;background:#214d70;border-color:#214d70;
-    transform:translateY(-2px);box-shadow:0 7px 16px rgba(33,77,112,.16);
+    transform:translateY(-2px);
 }
 #visi-misi .vm-value-detail{
     display:flex;align-items:center;gap:15px;max-width:760px;
-    margin:20px 0 0;padding:17px 19px;text-align:left;
-    color:#29465f;background:#f3f7fa;border:1px solid #e0e9f0;
-    border-radius:12px;box-shadow:none;
+    margin:20px 0 0;padding:16px 0;text-align:left;color:#29465f;
+    background:transparent;border:0;border-top:1px solid #dfe8ef;
+    border-bottom:1px solid #dfe8ef;border-radius:0;box-shadow:none;
 }
 #visi-misi .vm-value-detail-icon{
     display:grid;place-items:center;flex:0 0 44px;width:44px;height:44px;
-    color:#fff;background:#315f83;border-radius:12px;
+    color:#fff;background:#315f83;border-radius:10px;
 }
 #visi-misi .vm-value-detail h4{margin:0 0 4px;color:#173b5b;font-size:16px;font-weight:800}
 #visi-misi .vm-value-detail p{margin:0;font-size:14px;line-height:1.7}
-#visi-misi .vm-mission-heading{display:flex;align-items:center;justify-content:center;gap:18px;margin:62px 0 18px}
+#visi-misi .vm-mission-heading{
+    display:flex;align-items:center;justify-content:center;gap:18px;
+    margin:50px 0 18px;
+}
 #visi-misi .vm-mission-heading .line{height:1px;max-width:110px;flex:1;background:linear-gradient(90deg,transparent,#b9cbd9)}
 #visi-misi .vm-mission-heading .line:last-child{transform:rotate(180deg)}
 #visi-misi .vm-mission-heading h3{
@@ -1484,39 +1479,34 @@ body {
 }
 #visi-misi .vm-mission-card{
     position:relative;display:flex;align-items:flex-start;gap:18px;
-    min-height:160px;height:100%;padding:25px;
-    background:#fff;border:1px solid #e5edf3;border-radius:16px;
-    box-shadow:0 8px 24px rgba(23,59,91,.055);
-    transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+    min-height:0;height:100%;padding:22px 8px;
+    background:transparent;border:0;border-bottom:1px solid #e3ebf1;
+    border-radius:0;box-shadow:none;
+    transition:transform .22s ease,border-color .22s ease;
 }
-#visi-misi .vm-mission-card::before{
-    content:"";position:absolute;left:0;top:22px;bottom:22px;width:4px;
-    background:#8aa9c1;border-radius:0 5px 5px 0;
-}
+#visi-misi .vm-mission-card::before{display:none}
 #visi-misi .vm-mission-card:hover{
-    transform:translateY(-5px);border-color:#c4d5e2;
-    box-shadow:0 16px 34px rgba(23,59,91,.11);
+    transform:translateX(5px);border-color:#a9bfd0;box-shadow:none;
 }
 #visi-misi .vm-mission-icon{
-    display:grid;place-items:center;flex:0 0 52px;width:52px;height:52px;
-    margin:0;color:#315f83;background:#edf4f9;border-radius:14px;
-    box-shadow:none;transform:none;font-size:21px;
+    display:grid;place-items:center;flex:0 0 48px;width:48px;height:48px;
+    margin:0;color:#315f83;background:#edf4f9;border-radius:12px;
+    box-shadow:none;transform:none;font-size:20px;
 }
 #visi-misi .vm-mission-icon i{transform:none}
-#visi-misi .vm-mission-card h5{margin:2px 0 9px;color:#1c4565;font-size:16px;font-weight:800;line-height:1.5}
+#visi-misi .vm-mission-card h5{margin:2px 0 8px;color:#1c4565;font-size:16px;font-weight:800;line-height:1.5}
 #visi-misi .vm-mission-card p{margin:0;color:#6b7d8d;font-size:14px;line-height:1.8}
 @media(max-width:767px){
-    #visi-misi .vm-vision{padding:28px 22px 28px 27px;border-radius:16px}
-    #visi-misi .vm-vision::after{right:10px;top:16px;font-size:65px}
+    #visi-misi .vm-vision{padding:12px 0 24px}
     #visi-misi .vm-vision h3{font-size:30px}
-    #visi-misi .vm-mission-heading{margin-top:46px;gap:10px}
-    #visi-misi .vm-mission-card{min-height:0;padding:21px;gap:14px}
-    #visi-misi .vm-mission-icon{flex-basis:46px;width:46px;height:46px}
+    #visi-misi .vm-mission-heading{margin-top:40px;gap:10px}
+    #visi-misi .vm-mission-card{padding:19px 4px;gap:14px}
+    #visi-misi .vm-mission-icon{flex-basis:44px;width:44px;height:44px}
 }
 @media(max-width:420px){
     #visi-misi .vm-value{padding:9px 11px;font-size:12px}
-    #visi-misi .vm-mission-card{padding:18px}
-    #visi-misi .vm-mission-icon{flex-basis:42px;width:42px;height:42px}
+    #visi-misi .vm-mission-card{padding:17px 2px}
+    #visi-misi .vm-mission-icon{flex-basis:40px;width:40px;height:40px}
 }
 
 </style>
