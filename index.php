@@ -1960,7 +1960,7 @@ if (isset($koneksi) && $koneksi) {
         <p class="media-belajar-description">
             Sarana digital untuk membantu siswa memahami materi pelajaran.
         </p>
-        <a href="https://ollieenglish.kesug.com/" target="_blank" rel="noopener noreferrer"
+        <a href="https://mediapberirijarak.site.je/?i=1" target="_blank" rel="noopener noreferrer"
            class="media-belajar-button">
             <i class="bi bi-box-arrow-up-right me-2"></i>Buka Media Pembelajaran
         </a>
