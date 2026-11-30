@@ -274,7 +274,7 @@ body{margin:0;font-family:'Segoe UI',Tahoma,sans-serif;background:var(--bg);colo
 <div id="content">
     <header class="topbar">
         <button class="toggle-btn" id="sidebarCollapse" type="button" aria-label="Buka/tutup menu"><i class="bi bi-list"></i></button>
-        <div><i class="bi bi-person-circle me-2"></i>Halo, <strong><?= htmlspecialchars($namaAdmin, ENT_QUOTES, "UTF-8") ?></strong></div>
+        
     </header>
     <main class="main-container">
         <?php if (!$koneksi): ?><div class="alert alert-warning"><strong>Database belum terhubung.</strong> Periksa MySQL dan pastikan database <code>db_sdn1beririjarak_baru</code> sudah dibuat dan diisi melalui database.sql.</div><?php endif; ?>
