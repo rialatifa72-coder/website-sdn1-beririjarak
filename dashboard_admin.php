@@ -161,7 +161,7 @@ body{margin:0;font-family:'Segoe UI',Tahoma,sans-serif;background:var(--bg);colo
 .sidebar-menu a:hover,.sidebar-menu li.active a{background:rgba(216,198,154,.14);color:#fff}
 .sidebar-menu li.active a{border-left:4px solid #d8c69a;padding-left:16px}
 #content{flex:1;min-width:0}
-.topbar{height:64px;background:linear-gradient(100deg,#172d43,#31536d);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 24px}
+.topbar{height:64px;background:linear-gradient(100deg,#e7eef4,#d4e1eb);color:#20364a;display:flex;align-items:center;justify-content:space-between;padding:0 24px;border-bottom:1px solid #c5d3df;box-shadow:0 3px 12px rgba(32,54,74,.07)}
 .toggle-btn{border:0;background:transparent;color:#fff;font-size:24px}
 .main-container{padding:28px}
 .breadcrumb-text{font-size:14px;color:#718096;margin-bottom:22px}
