@@ -1263,6 +1263,41 @@ body {
 .program-pendidikan-photo{display:block;width:100%;height:190px;object-fit:cover;border-radius:14px;margin-bottom:18px}
 
 .program-pendidikan-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:18px}.program-pendidikan-gallery .program-pendidikan-photo{height:145px;margin:0}.program-pendidikan-gallery .program-pendidikan-photo:only-child{grid-column:1/-1;height:190px}
+
+/* Animasi card Program Pendidikan */
+#akademik .program-card{
+    position:relative;
+    overflow:hidden;
+    border:1px solid rgba(35,91,145,.10);
+    border-radius:20px;
+    background:#fff;
+    box-shadow:0 8px 24px rgba(25,65,105,.08);
+    opacity:0;
+    animation:programCardMasuk .75s ease forwards;
+    transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease;
+}
+#akademik .program-card:nth-child(2){animation-delay:.15s}
+#akademik .program-card:nth-child(3){animation-delay:.30s}
+#akademik .program-card:hover{
+    transform:translateY(-10px);
+    border-color:rgba(39,115,190,.35);
+    box-shadow:0 20px 38px rgba(25,75,125,.16);
+}
+#akademik .program-card h5{transition:color .3s ease}
+#akademik .program-card:hover h5{color:#1769aa}
+#akademik .program-card .program-pendidikan-photo{transition:transform .55s ease}
+#akademik .program-card:hover .program-pendidikan-photo{transform:scale(1.045)}
+#akademik .program-card .feature-icon{transition:transform .35s ease,background .35s ease}
+#akademik .program-card:hover .feature-icon{transform:translateY(-4px) scale(1.06)}
+@keyframes programCardMasuk{
+    from{opacity:0;transform:translateY(28px)}
+    to{opacity:1;transform:translateY(0)}
+}
+@media(prefers-reduced-motion:reduce){
+    #akademik .program-card{opacity:1;animation:none;transition:none}
+    #akademik .program-card:hover{transform:none}
+    #akademik .program-card .program-pendidikan-photo{transition:none}
+}
 </style>
 <style>
 .media-belajar-section {
@@ -1788,7 +1823,7 @@ foreach ($programTampil as $program):
  $fotoProgram = $program["foto"] ?? "";
 ?>
 <div class="col-md-4">
- <div class="info-card h-100">
+ <div class="info-card program-card h-100">
   <?php if (!empty($program["foto"]) && is_array($program["foto"])): ?>
    <div class="program-pendidikan-gallery">
     <?php foreach ($program["foto"] as $fotoProgram): if ($fotoProgram && is_file(__DIR__ . "/" . $fotoProgram)): ?>
