@@ -1,6 +1,20 @@
 <?php
 require_once __DIR__ . "/koneksi.php";
 
+$urlMediaPembelajaran = "https://mediapberirijarak.site.je/?i=1";
+if (isset($koneksi) && $koneksi) {
+    mysqli_query($koneksi, "CREATE TABLE IF NOT EXISTS tb_media_link (
+        id INT AUTO_INCREMENT PRIMARY KEY,
+        url_media VARCHAR(2048) NOT NULL,
+        updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4");
+    mysqli_query($koneksi, "INSERT INTO tb_media_link (url_media) SELECT 'https://mediapberirijarak.site.je/?i=1' WHERE NOT EXISTS (SELECT 1 FROM tb_media_link)");
+    $hasilUrlMedia = mysqli_query($koneksi, "SELECT url_media FROM tb_media_link ORDER BY id ASC LIMIT 1");
+    if ($hasilUrlMedia && ($barisUrlMedia = mysqli_fetch_assoc($hasilUrlMedia)) && filter_var($barisUrlMedia["url_media"], FILTER_VALIDATE_URL)) {
+        $urlMediaPembelajaran = $barisUrlMedia["url_media"];
+    }
+}
+
 $daftarGuru = false;
 if (isset($koneksi) && $koneksi) {
     // Pastikan kolom gelar tersedia meskipun halaman admin belum pernah dibuka.
@@ -1960,7 +1974,7 @@ if (isset($koneksi) && $koneksi) {
         <p class="media-belajar-description">
             Sarana digital untuk membantu siswa memahami materi pelajaran.
         </p>
-        <a href="https://mediapberirijarak.site.je/?i=1" target="_blank" rel="noopener noreferrer"
+        <a href="<?= htmlspecialchars($urlMediaPembelajaran, ENT_QUOTES, "UTF-8") ?>" target="_blank" rel="noopener noreferrer"
            class="media-belajar-button">
             <i class="bi bi-box-arrow-up-right me-2"></i>Buka Media Pembelajaran
         </a>
