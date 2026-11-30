@@ -399,7 +399,7 @@ body{margin:0;font-family:'Segoe UI',Tahoma,sans-serif;background:var(--bg);colo
                         <div class="col-md-4"><div class="border rounded-3 p-3 h-100"><div class="stat-icon mb-3"><i class="bi bi-person-workspace"></i></div><strong>Ruang Guru</strong><p class="small text-muted mb-0 mt-2">Ruang kerja pendidik dan tenaga kependidikan.</p></div></div>
                         <div class="col-md-4"><div class="border rounded-3 p-3 h-100"><div class="stat-icon mb-3"><i class="bi bi-person-badge"></i></div><strong>Ruang Kepala Sekolah</strong><p class="small text-muted mb-0 mt-2">Ruang untuk kegiatan administrasi dan pengelolaan sekolah.</p></div></div>
                         <div class="col-md-4"><div class="border rounded-3 p-3 h-100"><div class="stat-icon mb-3"><i class="bi bi-book"></i></div><strong>Perpustakaan</strong><p class="small text-muted mb-0 mt-2">Sarana pendukung literasi dan kegiatan membaca.</p></div></div>
-                        <div class="col-md-4"><div class="border rounded-3 p-3 h-100"><div class="stat-icon mb-3"><i class="bi bi-droplet"></i></div><strong>4 Kamar Mandi / WC</strong><p class="small text-muted mb-0 mt-2">Tercatat untuk guru laki-laki dan perempuan serta siswa laki-laki dan perempuan.</p></div></div>
+                        
                     </div>
                     <p class="small text-muted mt-3 mb-0">Dokumen juga mencatat sarana pembelajaran seperti meja, kursi, papan tulis, lemari, rak buku, alat peraga, dan laptop.</p>
                 </div>
