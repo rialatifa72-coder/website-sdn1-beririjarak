@@ -20,6 +20,31 @@ $page = $_GET["page"] ?? "beranda";
 if (!in_array($page, $allowedPages, true)) { $page = "beranda"; }
 
 if ($koneksi) {
+    mysqli_query($koneksi, "CREATE TABLE IF NOT EXISTS tb_media_link (
+        id INT AUTO_INCREMENT PRIMARY KEY,
+        url_media VARCHAR(2048) NOT NULL,
+        updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+    ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4");
+    mysqli_query($koneksi, "INSERT INTO tb_media_link (url_media) SELECT 'https://mediapberirijarak.site.je/?i=1' WHERE NOT EXISTS (SELECT 1 FROM tb_media_link)");
+}
+
+$pesanMedia = "";
+if ($page === "media" && $koneksi && $_SERVER["REQUEST_METHOD"] === "POST") {
+    $urlMedia = trim($_POST["url_media"] ?? "");
+    if (filter_var($urlMedia, FILTER_VALIDATE_URL) && strtolower((string) parse_url($urlMedia, PHP_URL_SCHEME)) === "https") {
+        $stmtMedia = mysqli_prepare($koneksi, "UPDATE tb_media_link SET url_media=? ORDER BY id ASC LIMIT 1");
+        mysqli_stmt_bind_param($stmtMedia, "s", $urlMedia);
+        if (mysqli_stmt_execute($stmtMedia) && mysqli_stmt_affected_rows($stmtMedia) >= 0) {
+            $pesanMedia = "Link media pembelajaran berhasil disimpan.";
+        } else {
+            $pesanMedia = "Link gagal disimpan. Silakan periksa database.";
+        }
+    } else {
+        $pesanMedia = "Masukkan link lengkap yang valid dan diawali https://.";
+    }
+}
+
+if ($koneksi) {
     mysqli_query($koneksi, "CREATE TABLE IF NOT EXISTS tb_fasilitas (
         id INT AUTO_INCREMENT PRIMARY KEY,
         nama_fasilitas VARCHAR(150) NOT NULL,
@@ -387,6 +412,26 @@ body{margin:0;font-family:'Segoe UI',Tahoma,sans-serif;background:var(--bg);colo
                 </div>
             </div>
             </div>
+            </div>
+        <?php elseif ($page === "media"): ?>
+            <?php
+            $dataMedia = $koneksi ? mysqli_query($koneksi, "SELECT url_media FROM tb_media_link ORDER BY id ASC LIMIT 1") : false;
+            $mediaSaatIni = ($dataMedia && mysqli_num_rows($dataMedia) > 0) ? mysqli_fetch_assoc($dataMedia)["url_media"] : "https://mediapberirijarak.site.je/?i=1";
+            ?>
+            <div class="dashboard-heading">
+                <div class="dashboard-heading-icon"><i class="bi bi-journal-bookmark-fill"></i></div>
+                <div><h2 class="h4 fw-bold mb-1">Media Pembelajaran</h2><p class="text-muted mb-0">Atur tautan media pembelajaran yang ditampilkan pada halaman utama website.</p></div>
+            </div>
+            <?php if ($pesanMedia !== ""): ?><div class="alert alert-info"><?= h($pesanMedia) ?></div><?php endif; ?>
+            <div class="card-custom">
+                <h5 class="card-title-custom">Pengaturan Link Media Pembelajaran</h5>
+                <form method="POST" action="dashboard_admin.php?page=media">
+                    <label for="url_media" class="form-label fw-semibold">Link Media Pembelajaran</label>
+                    <input type="url" class="form-control mb-2" id="url_media" name="url_media" value="<?= h($mediaSaatIni) ?>" placeholder="https://contoh.com" required>
+                    <small class="text-muted d-block mb-3">Gunakan alamat lengkap yang diawali https://.</small>
+                    <button type="submit" class="btn btn-primary"><i class="bi bi-save me-1"></i>Simpan Link</button>
+                    <a class="btn btn-outline-secondary ms-1" href="<?= h($mediaSaatIni) ?>" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right me-1"></i>Uji Link</a>
+                </form>
             </div>
         <?php elseif ($page === "fasilitas"): ?>
             <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
