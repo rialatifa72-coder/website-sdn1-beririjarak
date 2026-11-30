@@ -1390,6 +1390,30 @@ body {
 .school-stats-section{padding:42px 0 70px;background:#fff}
 .school-stats-title{margin:0 0 22px;color:#172b45;font-size:clamp(25px,3vw,32px);font-weight:700}
 @media(max-width:575px){.school-detail-card{padding:10px 14px;border-radius:19px}.school-detail-item{gap:14px;padding:13px 4px}.school-detail-icon{width:52px;height:52px;flex-basis:52px;font-size:23px}.school-detail-label{font-size:14px}.school-detail-item strong,.school-detail-item a{font-size:16px}.school-stats-section{padding-top:34px}}
+
+/* Penyegaran tampilan bagian visi dan misi */
+#visi-misi{position:relative;background:linear-gradient(180deg,#f4f8fc 0%,#ffffff 72%);overflow:hidden}
+#visi-misi .section-label{display:inline-block;padding:7px 16px;border-radius:30px;background:#e5eef7;color:#244b6c;font-weight:800;letter-spacing:1.2px}
+#visi-misi .section-title{color:#173b5b;font-weight:850;letter-spacing:-.7px}
+#visi-misi .section-subtitle{max-width:680px;margin:12px auto 0;color:#687b8e;line-height:1.8}
+#visi-misi .vm-vision{padding:clamp(28px,5vw,54px);border-radius:30px;background:radial-gradient(circle at 88% 12%,rgba(255,255,255,.22),transparent 24%),linear-gradient(130deg,#102d49 0%,#1d527c 58%,#397ca7 100%);box-shadow:0 22px 48px rgba(18,55,85,.2)}
+#visi-misi .vm-eyebrow{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.28);letter-spacing:1.6px}
+#visi-misi .vm-vision h3{font-size:clamp(30px,4.5vw,43px);line-height:1.2}
+#visi-misi .vm-vision p{font-size:clamp(16px,2vw,19px);line-height:1.9}
+#visi-misi .vm-value{border-radius:14px;padding:12px 16px}
+#visi-misi .vm-value-button.active{color:#173b5b;background:#fff;box-shadow:0 8px 22px rgba(0,0,0,.2)}
+#visi-misi .vm-value-detail{box-shadow:0 12px 30px rgba(0,0,0,.12)}
+#visi-misi .vm-mission-heading{margin-top:54px;margin-bottom:28px}
+#visi-misi .vm-mission-heading .line{height:3px;width:54px;border-radius:4px;background:#8aa9c2;opacity:.7}
+#visi-misi .vm-mission-heading h3{font-size:clamp(23px,3vw,30px);color:#173b5b}
+#visi-misi .vm-mission-card{position:relative;gap:20px;padding:26px;border:1px solid #e2ebf3;border-radius:22px;background:linear-gradient(145deg,#fff 0%,#f8fbfe 100%);box-shadow:0 10px 28px rgba(25,60,90,.07);overflow:hidden}
+#visi-misi .vm-mission-card::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:4px;border-radius:0 5px 5px 0;background:linear-gradient(180deg,#477fa8,#9abbd3)}
+#visi-misi .vm-mission-card:hover{transform:translateY(-7px);border-color:#b9d0e2;box-shadow:0 18px 36px rgba(25,60,90,.13)}
+#visi-misi .vm-mission-icon{width:58px;height:58px;min-width:58px;border-radius:18px;color:#fff;background:linear-gradient(145deg,#315f83,#6f9bb9);box-shadow:0 8px 18px rgba(49,95,131,.2)}
+#visi-misi .vm-mission-card h5{font-size:17px;line-height:1.45;color:#1d4565}
+#visi-misi .vm-mission-card p{font-size:14px;line-height:1.8;color:#687b8e}
+@media(max-width:576px){#visi-misi .vm-mission-card{padding:21px;gap:14px}#visi-misi .vm-mission-icon{width:48px;height:48px;min-width:48px;border-radius:15px;font-size:20px}}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
