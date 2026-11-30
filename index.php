@@ -1108,7 +1108,7 @@ body {
 .profil-floating{position:absolute;z-index:3;top:30px;right:-3px;display:flex;align-items:center;gap:9px;padding:12px 16px;background:#fff;color:#123d76;border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.1);font-size:11px;font-weight:800}
 .profil-floating i{color:#f3a623;font-size:18px}
 .profil-information{padding:10px 0 10px 15px}
-.profil-eyebrow{display:inline-flex;align-items:center;gap:10px;margin-bottom:18px;padding:10px 18px;color:#1265d8;background:#eaf2ff;border:1px solid #d8e7ff;border-radius:999px;font-family:"Plus Jakarta Sans",sans-serif;font-size:16px;font-weight:800;letter-spacing:2px}
+.profil-eyebrow{display:inline-flex;align-items:center;gap:10px;margin-bottom:18px;padding:10px 18px;color:#174b73;background:#eaf2ff;border:1px solid #d8e7ff;border-radius:999px;font-family:"Trebuchet MS","Segoe UI",sans-serif;font-size:17px;font-weight:900;letter-spacing:3px;text-shadow:0 2px 8px rgba(23,75,115,.10)}
 .profil-eyebrow-animate strong{display:inline-flex;align-items:center;white-space:pre}
 .profil-eyebrow-animate strong span{display:inline-block;opacity:0;transform:translateY(9px);animation:profilLetterReveal .65s ease forwards}
 .profil-eyebrow-animate strong span:nth-child(1){animation-delay:.15s}
