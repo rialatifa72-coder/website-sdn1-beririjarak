@@ -1652,6 +1652,81 @@ body {
  #visi-misi .vm-value,#visi-misi .vm-value::after,#visi-misi .vm-mission-card{transition:none}
 }
 
+
+/* BERANDA MODERN - penyesuaian mengikuti referensi */
+.navbar{position:absolute;top:0;left:4.4%;width:91.2%;margin:0 auto;padding:12px 24px;background:linear-gradient(105deg,#102d63 0%,#173d79 55%,#123466 100%);border-radius:0 0 28px 28px;box-shadow:0 10px 28px rgba(5,28,69,.22)}
+.navbar>.container{max-width:100%;padding-left:12px;padding-right:12px}
+.navbar-brand{margin-left:0}
+.navbar .nav-link{font-size:13px;font-weight:600;padding:10px 13px!important;border-radius:24px;white-space:nowrap}
+.navbar .nav-link:hover,.navbar .nav-link:focus{color:#173b63!important;background:rgba(255,255,255,.18)}
+.navbar .nav-item:first-child .nav-link{background:#a9d9ff;color:#12345e!important;padding-left:18px!important;padding-right:18px!important}
+.navbar .btn-primary{background:#2674e8;border:0;border-radius:25px;padding:9px 22px!important;font-weight:700}
+.hero{min-height:535px;padding-top:55px;background:
+linear-gradient(90deg,rgba(7,31,74,.88) 0%,rgba(8,39,83,.68) 38%,rgba(8,39,83,.10) 78%,rgba(8,39,83,.03) 100%),
+linear-gradient(0deg,rgba(8,37,79,.20),rgba(8,37,79,.04)),
+url("guru.jpeg") center 43%/cover no-repeat}
+.hero-content{padding:105px 0 78px}
+.hero-school-badge{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;margin-bottom:12px;border:1px solid rgba(255,255,255,.35);border-radius:22px;background:rgba(10,43,91,.55);font-size:12px;font-weight:700}
+.hero-school-badge i{color:#ffd34f}
+.hero h1{max-width:610px;font-size:clamp(27px,3.1vw,39px);line-height:1.16;letter-spacing:-.6px}
+.hero-title-animate .hero-word:nth-of-type(3){color:#ffc64a;-webkit-text-fill-color:#ffc64a}
+.hero-tagline{font-size:15px;font-style:italic;font-weight:500;line-height:1.65;color:#f0f5ff!important;margin-top:14px!important;margin-bottom:18px!important}
+.btn-utama{background:#2674e8;border-radius:18px;padding:12px 22px}
+.btn-outline-light-custom{border-radius:18px;padding:11px 21px;font-weight:600}
+.school-stats-section{margin-top:-34px;padding:0 0 16px}
+.school-stats-title{display:none}
+.school-stats-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;background:#fff;border:1px solid #e8eff8;border-radius:20px;box-shadow:0 12px 32px rgba(17,55,104,.12);padding:15px 12px}
+.school-stat-item{min-width:0;display:flex;align-items:center;justify-content:center;gap:13px;padding:4px 12px;border-right:1px solid #dce5f0}
+.school-stat-item:last-child{border-right:0}
+.school-stat-item>i{font-size:32px;color:#2876d8;flex-shrink:0}
+.school-stat-item div{display:flex;flex-direction:column;min-width:0}
+.school-stat-item strong{font-size:20px;line-height:1.2;color:#173b63;font-weight:800}
+.school-stat-item span{font-size:11px;line-height:1.4;color:#425873}
+.quick-menu-section{padding:12px 0 28px;background:linear-gradient(180deg,#fff 0%,#f8fbff 100%)}
+.quick-menu-heading{display:flex;align-items:center;justify-content:center;gap:14px;color:#173b63}
+.quick-menu-heading span{width:65px;height:2px;background:linear-gradient(90deg,transparent,#2876d8)}
+.quick-menu-heading span:last-child{background:linear-gradient(90deg,#2876d8,transparent)}
+.quick-menu-heading h2{font-size:24px;font-weight:800;margin:0}
+.quick-menu-subtitle{text-align:center;color:#60738b;font-size:12px;margin:4px 0 18px}
+.quick-menu-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;max-width:1120px;margin:0 auto}
+.quick-menu-card{min-height:100px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;text-align:center;text-decoration:none;color:#173b63;background:linear-gradient(145deg,#f4f8ff,#eaf1fc);border:1px solid #e2eaf6;border-radius:17px;box-shadow:0 5px 15px rgba(23,59,99,.05);transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
+.quick-menu-card:hover{transform:translateY(-5px);background:#fff;box-shadow:0 12px 24px rgba(23,59,99,.13);color:#1769d2}
+.quick-menu-icon{height:43px;display:flex;align-items:center;justify-content:center;color:#2876d8;font-size:34px}
+.quick-menu-card strong{font-size:13px;font-weight:800}
+.profil-modern{padding-top:16px;padding-bottom:70px;background:#f8fbff}
+.profil-modern .profil-main-image{border-radius:22px}
+@media(max-width:991px){
+.navbar{position:absolute;left:3%;width:94%;padding:10px 16px;border-radius:0 0 22px 22px}
+.navbar-collapse{background:#14366b;padding:12px 15px;margin-top:10px;border-radius:15px}
+.navbar .nav-link{padding:9px 12px!important}
+.hero{min-height:560px;padding-top:70px;background-position:58% center}
+.hero-content{padding:100px 0 70px}
+.quick-menu-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.school-stat-item{gap:8px;padding:5px}
+.school-stat-item>i{font-size:26px}
+.school-stat-item strong{font-size:17px}
+}
+@media(max-width:575px){
+.navbar{left:2%;width:96%;padding:8px 10px}
+.hero{min-height:590px;background-position:60% center}
+.hero-content{padding:105px 0 75px}
+.hero h1{font-size:29px;max-width:100%}
+.hero-tagline{font-size:13px}
+.school-stats-section{margin-top:-24px;padding-left:12px;padding-right:12px}
+.school-stats-strip{grid-template-columns:repeat(2,minmax(0,1fr));padding:10px 5px}
+.school-stat-item{justify-content:flex-start;border-right:0;border-bottom:1px solid #e5edf6;padding:9px 8px}
+.school-stat-item:nth-child(odd){border-right:1px solid #e5edf6}
+.school-stat-item:last-child{grid-column:1/-1;border-bottom:0;justify-content:center}
+.school-stat-item>i{font-size:23px}
+.school-stat-item strong{font-size:16px}
+.school-stat-item span{font-size:10px}
+.quick-menu-section{padding:15px 0 22px}
+.quick-menu-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.quick-menu-card{min-height:92px}
+.quick-menu-heading h2{font-size:21px}
+.quick-menu-heading span{width:35px}
+}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1725,18 +1800,14 @@ body {
 
 
 
+<div class="hero-school-badge"><i class="bi bi-star-fill"></i> SDN 1 Beririjarak</div>
 <h1 class="hero-title-animate"><span class="hero-word" style="--word-delay: 0.00s">MENCETAK</span> <span class="hero-word" style="--word-delay: 0.55s">GENERASI</span> <span class="hero-word" style="--word-delay: 1.10s">CIKAL,</span> <span class="hero-word" style="--word-delay: 1.65s">CERDAS,</span> <span class="hero-word" style="--word-delay: 2.20s">BERIMAN,</span> <span class="hero-word" style="--word-delay: 2.75s">KREATIF,</span> <span class="hero-word" style="--word-delay: 3.30s">AMANAH,</span> <span class="hero-word" style="--word-delay: 3.85s">DAN</span> <span class="hero-word" style="--word-delay: 4.40s">PEDULI</span> <span class="hero-word" style="--word-delay: 4.95s">LINGKUNGAN</span></h1>
 
 
-<p class="mt-4 mb-4">
-    Selamat datang di website resmi SDN 1 Beririjarak.
-    Mari bersama membangun lingkungan belajar yang nyaman,
-    menyenangkan, berkarakter, dan mendukung prestasi setiap siswa.
-</p>
+<p class="mt-4 mb-4 hero-tagline">Bersama kita wujudkan pendidikan yang berkualitas<br>untuk masa depan yang lebih baik.</p>
 
-<a href="#profil" class="btn-utama me-2 mb-2">
-    Kenali Sekolah Kami <i class="bi bi-arrow-right ms-2"></i>
-</a>
+<a href="#profil" class="btn-utama me-2 mb-2">Kenali Sekolah Kami <i class="bi bi-arrow-right ms-2"></i></a>
+<a href="#galeri" class="btn-outline-light-custom mb-2"><i class="bi bi-image me-2"></i>Lihat Galeri</a>
 
 
 
@@ -1745,6 +1816,37 @@ body {
 </header>
 
 <!-- PROFIL SEKOLAH -->
+<!-- STATISTIK SEKOLAH -->
+<section class="stats school-stats-section">
+<div class="container">
+<h2 class="school-stats-title">Statistik Sekolah</h2>
+<div class="school-stats-strip">
+    <div class="school-stat-item"><i class="bi bi-mortarboard-fill"></i><div><strong>50203014</strong><span>NPSN</span></div></div>
+    <div class="school-stat-item"><i class="bi bi-award-fill"></i><div><strong>B</strong><span>Akreditasi</span></div></div>
+    <div class="school-stat-item"><i class="bi bi-calendar3"></i><div><strong>1968</strong><span>Tahun Berdiri</span></div></div>
+    <div class="school-stat-item"><i class="bi bi-people-fill"></i><div><strong>15</strong><span>Guru &amp; Tenaga Kependidikan</span></div></div>
+    <div class="school-stat-item"><i class="bi bi-people-fill"></i><div><strong>211</strong><span>Peserta Didik</span></div></div>
+</div>
+</div>
+</section>
+
+
+<!-- MENU UTAMA -->
+<section class="quick-menu-section">
+<div class="container">
+    <div class="quick-menu-heading"><span></span><h2>Menu Utama</h2><span></span></div>
+    <p class="quick-menu-subtitle">Akses cepat untuk informasi yang Anda butuhkan</p>
+    <div class="quick-menu-grid">
+        <a class="quick-menu-card" href="#guru"><span class="quick-menu-icon"><i class="bi bi-person-video3"></i></span><strong>Data Guru</strong></a>
+        <a class="quick-menu-card" href="login.php"><span class="quick-menu-icon"><i class="bi bi-people-fill"></i></span><strong>Data Siswa</strong></a>
+        <a class="quick-menu-card" href="#prestasi"><span class="quick-menu-icon"><i class="bi bi-trophy-fill"></i></span><strong>Prestasi Sekolah</strong></a>
+        <a class="quick-menu-card" href="#galeri"><span class="quick-menu-icon"><i class="bi bi-images"></i></span><strong>Galeri Foto</strong></a>
+        <a class="quick-menu-card" href="#ekstrakurikuler"><span class="quick-menu-icon"><i class="bi bi-tent-fill"></i></span><strong>Ekstrakurikuler</strong></a>
+        <a class="quick-menu-card" href="#fasilitas"><span class="quick-menu-icon"><i class="bi bi-house-heart-fill"></i></span><strong>Fasilitas Sekolah</strong></a>
+    </div>
+</div>
+</section>
+
 <section class="profil-modern" id="profil">
 <div class="container">
     <div class="row align-items-center g-5">
@@ -1813,74 +1915,6 @@ body {
         </div>
     </div>
 
-</div>
-</section>
-
-
-
-<!-- STATISTIK SEKOLAH -->
-<section class="stats school-stats-section">
-<div class="container">
-<h2 class="school-stats-title">Statistik Sekolah</h2>
-<div class="row g-3">
-
-<div class="col-6 col-md-4 col-lg-2 stat-card-animate">
-    <div class="stat-card interactive-card" onclick="cardClick(this)">
-        <i class="bi bi-upc-scan"></i>
-        <h3>50203014</h3>
-        <p>NPSN Sekolah</p>
-    </div>
-</div>
-
-<div class="col-6 col-md-4 col-lg-2 stat-card-animate">
-    <div class="stat-card interactive-card" onclick="cardClick(this)">
-        <i class="bi bi-collection-fill"></i>
-        <h3>11</h3>
-        <p>Rombongan Belajar</p>
-    </div>
-</div>
-
-<div class="col-6 col-md-4 col-lg-2 stat-card-animate">
-    <div class="stat-card interactive-card" onclick="cardClick(this)">
-        <i class="bi bi-patch-check-fill"></i>
-        <h3>B</h3>
-        <p>Akreditasi</p>
-    </div>
-</div>
-
-<div class="col-6 col-md-4 col-lg-2 stat-card-animate">
-    <div class="stat-card interactive-card" onclick="cardClick(this)">
-        <i class="bi bi-calendar-check-fill"></i>
-        <h3>1968</h3>
-        <p>Tahun Berdiri</p>
-    </div>
-</div>
-
-<div class="col-6 col-md-4 col-lg-2 stat-card-animate">
-    <div class="stat-card interactive-card" onclick="cardClick(this)">
-        <i class="bi bi-person-workspace"></i>
-        <h3>15</h3>
-        <p>Guru & Tenaga Kependidikan</p>
-    </div>
-</div>
-
-<div class="col-6 col-md-4 col-lg-2 stat-card-animate">
-    <div class="stat-card interactive-card" onclick="cardClick(this)">
-        <i class="bi bi-people-fill"></i>
-        <h3>211</h3>
-        <p>Peserta Didik</p>
-    </div>
-</div>
-
-<div class="col-6 col-md-4 col-lg-2 stat-card-animate">
-    <div class="stat-card interactive-card" onclick="cardClick(this)">
-        <i class="bi bi-building"></i>
-        <h3>6</h3>
-        <p>Ruang Kelas</p>
-    </div>
-</div>
-
-</div>
 </div>
 </section>
 
