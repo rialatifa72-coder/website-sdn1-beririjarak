@@ -1799,6 +1799,40 @@ url("guru.jpeg") center 43%/cover no-repeat}
 .sambutan-thanks strong{font-size:26px}
 }
 
+
+/* FASILITAS SEKOLAH - kartu foto modern */
+#fasilitas{position:relative;overflow:hidden;padding:86px 0 94px;background:radial-gradient(ellipse at 8% 12%,rgba(120,174,215,.18),transparent 32%),linear-gradient(135deg,#edf5fc 0%,#fff 52%,#eef4fa 100%)}
+#fasilitas:before{content:"";position:absolute;right:-130px;top:90px;width:330px;height:330px;border:1px solid rgba(47,104,153,.13);border-radius:50%;box-shadow:0 0 0 35px rgba(47,104,153,.035),0 0 0 70px rgba(47,104,153,.025);pointer-events:none}
+#fasilitas>.container{position:relative;z-index:1}
+#fasilitas .section-label{display:inline-flex;padding:8px 20px;border-radius:25px;background:#e0edf8;color:#285b85;font-weight:800;letter-spacing:.7px}
+#fasilitas .section-title{font-size:clamp(29px,3.5vw,40px);font-weight:850;color:#173b63;margin:14px 0 10px}
+#fasilitas .section-subtitle{max-width:600px;margin:0 auto 34px;color:#687d92;font-size:15px;line-height:1.7}
+#fasilitas .row.g-4{row-gap:26px!important}
+#fasilitas .ekskul-card{height:100%;display:flex;flex-direction:column;background:#fff;border-radius:22px!important;overflow:hidden;box-shadow:0 12px 32px rgba(22,58,94,.09);border:1px solid #e2ebf3!important;transition:transform .3s ease,box-shadow .3s ease}
+#fasilitas .ekskul-card:hover{transform:translateY(-7px);box-shadow:0 20px 40px rgba(22,58,94,.16)}
+#fasilitas .ekskul-cover{height:235px;position:relative;overflow:hidden;background:linear-gradient(135deg,#dceaf6,#b9d0e5)}
+#fasilitas .ekskul-cover img{width:100%;height:100%;object-fit:cover;transition:transform .55s ease}
+#fasilitas .ekskul-card:hover .ekskul-cover img{transform:scale(1.07)}
+#fasilitas .ekskul-cover-shade{background:linear-gradient(180deg,rgba(9,33,59,.02) 15%,rgba(9,33,59,.72) 100%)}
+#fasilitas .ekskul-photo-count{top:15px;right:15px;left:auto;padding:7px 12px;border-radius:20px;background:rgba(255,255,255,.94);color:#24557e;font-size:11px;font-weight:800;box-shadow:0 4px 12px rgba(0,0,0,.08)}
+#fasilitas .ekskul-cover-title{left:20px;right:18px;bottom:18px}
+#fasilitas .ekskul-kicker{font-size:10px;letter-spacing:1.7px;color:#d7eaff;font-weight:800}
+#fasilitas .ekskul-cover-title h3{font-size:23px;line-height:1.2;color:#fff;font-weight:850;margin:5px 0 0;text-shadow:0 2px 8px rgba(0,0,0,.25)}
+#fasilitas .ekskul-card-body{flex:1;padding:18px 20px 20px;background:#fff}
+#fasilitas .ekskul-card-body p{font-size:13px;line-height:1.7;color:#687b8e;margin-bottom:15px}
+#fasilitas .ekskul-open-link{display:inline-flex;align-items:center;gap:8px;color:#2469ad;font-size:13px;font-weight:800}
+#fasilitas .ekskul-open-link i{font-size:17px}
+#fasilitas .ekskul-cover-placeholder{height:100%;display:flex;align-items:center;justify-content:center;color:#5b8db8;font-size:65px;background:linear-gradient(135deg,#e8f2fa,#cbddec)}
+#fasilitas .modal-content{border:0;border-radius:20px;overflow:hidden}
+#fasilitas .modal-header{background:#173b63;color:#fff}
+#fasilitas .modal-title{font-weight:800}
+@media(max-width:767px){
+#fasilitas{padding:64px 0}
+#fasilitas .ekskul-cover{height:210px}
+#fasilitas .ekskul-cover-title h3{font-size:20px}
+#fasilitas .section-subtitle{font-size:13px;padding:0 10px}
+}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
