@@ -1167,6 +1167,33 @@ body {
 @media(max-width:575px){.profil-modern{padding:55px 0}.profil-visual{padding:12px 8px 15px 0}.profil-main-image{height:340px;border-radius:18px}.profil-photo-overlay{left:10px;right:15px;bottom:28px;padding:13px}.profil-photo-overlay h4{font-size:16px}.profil-floating{top:18px;right:0;font-size:9px}.profil-information h2{font-size:30px}.profil-commitment{margin-top:48px}.commitment-card{min-height:0}}
 
 
+/* ANIMASI JUDUL SAMBUTAN KEPALA SEKOLAH */
+.sambutan-label-animate{
+    display:inline-block;
+    animation:sambutanLabelMasuk .9s ease both;
+}
+.sambutan-title-animate span{
+    display:inline-block;
+    opacity:0;
+    transform:translateY(24px);
+    animation:sambutanKataMasuk .85s cubic-bezier(.2,.75,.25,1) forwards;
+}
+.sambutan-title-animate span:nth-child(1){animation-delay:.25s}
+.sambutan-title-animate span:nth-child(2){animation-delay:.75s}
+.sambutan-title-animate span:nth-child(3){animation-delay:1.25s}
+@keyframes sambutanLabelMasuk{
+    from{opacity:0;transform:translateY(-14px)}
+    to{opacity:1;transform:translateY(0)}
+}
+@keyframes sambutanKataMasuk{
+    to{opacity:1;transform:translateY(0)}
+}
+@media(prefers-reduced-motion:reduce){
+    .sambutan-label-animate,.sambutan-title-animate span{
+        animation:none;opacity:1;transform:none
+    }
+}
+
 /* KATA PENGANTAR KEPALA SEKOLAH */
 .sambutan-section{position:relative;overflow:hidden;background:linear-gradient(145deg,#f3f7ff,#fff 70%)}
 .sambutan-section .section-subtitle{max-width:650px;margin:12px auto 0;color:#718096;line-height:1.8}
@@ -2071,8 +2098,8 @@ url("guru.jpeg") center 43%/cover no-repeat}
 <section class="section section-light sambutan-section" id="sambutan">
 <div class="container">
     <div class="text-center mb-5">
-        <span class="section-label">Sambutan</span>
-        <h2 class="section-title">Sambutan Kepala Sekolah</h2>
+        <span class="section-label sambutan-label-animate">Sambutan</span>
+        <h2 class="section-title sambutan-title-animate"><span>Sambutan</span> <span>Kepala</span> <span>Sekolah</span></h2>
         <p class="section-subtitle">Pesan dan harapan Kepala Sekolah untuk seluruh warga sekolah.</p>
     </div>
 
