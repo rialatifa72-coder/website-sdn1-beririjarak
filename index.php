@@ -1662,8 +1662,8 @@ body {
 .navbar .nav-item:first-child .nav-link{background:#a9d9ff;color:#12345e!important;padding-left:18px!important;padding-right:18px!important}
 .navbar .btn-primary{background:#2674e8;border:0;border-radius:25px;padding:9px 22px!important;font-weight:700}
 .hero{min-height:535px;padding-top:55px;background:
-linear-gradient(90deg,rgba(7,31,74,.88) 0%,rgba(8,39,83,.68) 38%,rgba(8,39,83,.10) 78%,rgba(8,39,83,.03) 100%),
-linear-gradient(0deg,rgba(8,37,79,.20),rgba(8,37,79,.04)),
+linear-gradient(90deg,rgba(7,31,74,.66) 0%,rgba(8,39,83,.42) 38%,rgba(8,39,83,.06) 78%,rgba(8,39,83,.01) 100%),
+linear-gradient(0deg,rgba(8,37,79,.12),rgba(8,37,79,.01)),
 url("guru.jpeg") center 43%/cover no-repeat}
 .hero-content{padding:105px 0 78px}
 .hero-school-badge{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;margin-bottom:12px;border:1px solid rgba(255,255,255,.35);border-radius:22px;background:rgba(10,43,91,.55);font-size:12px;font-weight:700}
