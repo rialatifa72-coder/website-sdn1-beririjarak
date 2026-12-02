@@ -1757,6 +1757,48 @@ url("guru.jpeg") center 43%/cover no-repeat}
 .sambutan-section .section-subtitle{margin-bottom:25px}
 }
 
+
+/* SAMBUTAN KEPALA SEKOLAH - desain editorial inspirasi biru */
+.sambutan-section{position:relative;overflow:hidden;padding:82px 0 92px;background:radial-gradient(ellipse at 12% 8%,rgba(112,176,226,.22),transparent 34%),linear-gradient(135deg,#edf5ff 0%,#fff 54%,#eaf3fb 100%)}
+.sambutan-section:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 95% 40%,rgba(111,163,204,.13),transparent 30%);pointer-events:none}
+.sambutan-section>.container{position:relative;z-index:1}
+.sambutan-section .section-label{display:inline-flex;padding:9px 25px;border-radius:28px;background:#2469bd;color:white;font-size:17px;font-weight:800}
+.sambutan-section .section-title{font-size:clamp(32px,4vw,46px);font-weight:850;color:#12396d;margin:13px 0 10px}
+.sambutan-section .section-title:after{content:"";display:block;width:190px;height:5px;margin:13px auto 0;border-radius:10px;background:#f3bd38}
+.sambutan-section .section-subtitle{color:#526d8a;font-size:15px;margin-bottom:32px}
+.sambutan-card{position:relative;display:grid;grid-template-columns:minmax(250px,390px) minmax(0,1fr);gap:35px;align-items:center;padding:32px;background:rgba(255,255,255,.70);border:1px solid rgba(206,224,242,.9);border-radius:28px;box-shadow:0 20px 55px rgba(24,67,112,.10);overflow:hidden}
+.sambutan-card:after{content:"";position:absolute;right:-70px;top:0;width:340px;height:100%;background:linear-gradient(90deg,transparent,rgba(112,168,211,.09));pointer-events:none}
+.sambutan-photo-column{position:relative;z-index:1;text-align:center;padding:0 0 20px}
+.sambutan-photo{height:440px;object-fit:cover;object-position:center 15%;border:8px solid #fff;border-radius:32px 32px 24px 24px;box-shadow:0 15px 35px rgba(16,55,98,.20)}
+.sambutan-photo-caption{position:relative;margin:-28px -12px 0;padding:20px 17px 18px;border:0;border-radius:28px;background:linear-gradient(115deg,#123a78,#0757ad);color:#fff;box-shadow:0 13px 28px rgba(12,52,108,.22);text-align:left}
+.sambutan-photo-caption span{color:#e4efff}
+.sambutan-photo-caption strong{display:block;color:#fff;font-size:18px;line-height:1.45}
+.sambutan-photo-caption span:last-child{color:#e4efff!important;font-size:14px!important}
+.sambutan-content{position:relative;z-index:1;padding:5px 10px}
+.sambutan-mark{display:none}
+.sambutan-body{color:#173b68;font-size:16px;line-height:1.8}
+.sambutan-body p{text-align:left;margin-bottom:18px}
+.sambutan-body .sambutan-opening{font-family:Georgia,serif;font-style:italic;font-weight:700;font-size:29px;color:#12396d;margin-bottom:22px}
+.sambutan-body .sambutan-greeting{padding-top:15px;border-top:1px solid #d9e6f3;color:#174b83;font-weight:750}
+.sambutan-thanks{display:flex;align-items:center;gap:20px;margin-top:28px;padding:18px 25px;border-radius:28px;background:linear-gradient(100deg,#d9eaff,#c5e0ff);color:#12396d}
+.sambutan-thanks>i{font-size:45px}
+.sambutan-thanks div{display:flex;flex-direction:column}
+.sambutan-thanks strong{font-family:Georgia,serif;font-style:italic;font-size:31px;line-height:1.2}
+.sambutan-thanks span{font-size:14px;font-weight:700;margin-top:3px}
+@media(max-width:767px){
+.sambutan-section{padding:62px 0}
+.sambutan-card{grid-template-columns:1fr;gap:24px;padding:18px;border-radius:22px}
+.sambutan-photo-column{max-width:330px;width:100%;margin:0 auto}
+.sambutan-photo{height:370px;border-radius:25px}
+.sambutan-photo-caption{margin:-25px -5px 0;padding:17px 14px}
+.sambutan-photo-caption strong{font-size:16px}
+.sambutan-content{padding:5px 3px}
+.sambutan-body{font-size:14px;line-height:1.8}
+.sambutan-body .sambutan-opening{font-size:24px}
+.sambutan-thanks{padding:15px 18px}
+.sambutan-thanks strong{font-size:26px}
+}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1971,9 +2013,10 @@ url("guru.jpeg") center 43%/cover no-repeat}
                 </div>
                 <div class="sambutan-content">
                     <div class="sambutan-mark"><i class="bi bi-quote"></i></div>
-                    <div class="sambutan-body">                    <p>Dengan penuh rasa syukur, website resmi SD NEGERI 1 BERIRIJARAK dapat hadir sebagai jendela informasi dan komunikasi bagi seluruh warga sekolah dan masyarakat luas. Di era digital ini, keberadaan website sekolah bukan lagi sekadar pelengkap, melainkan sebuah kebutuhan. Website ini kami hadirkan sebagai sarana untuk menyampaikan informasi secara transparan, cepat dan akurat mengenai profil sekolah, program pendidikan, prestasi siswa, karya guru, serta berbagai kegiatan sekolah. Kami menyadari bahwa pendidikan adalah tanggung jawab bersama antara sekolah, orang tua, dan masyarakat. Oleh karena itu, melalui website ini kami berharap terjalin komunikasi yang lebih baik, sehingga dapat mendukung terciptanya lingkungan belajar yang kondusif, kreatif, dan berprestasi. Terima kasih kepada seluruh tim yang telah berkontribusi dalam pembuatan website ini. Semoga website ini memberikan manfaat dan menjadi media inspirasi bagi kita semua dalam memajukan dunia pendidikan.</p>
+                    <div class="sambutan-body"><p class="sambutan-opening">Assalamu’alaikum Wr. Wb.</p><p>Dengan penuh rasa syukur, website resmi SD NEGERI 1 BERIRIJARAK dapat hadir sebagai jendela informasi dan komunikasi bagi seluruh warga sekolah dan masyarakat luas. Di era digital ini, keberadaan website sekolah bukan lagi sekadar pelengkap, melainkan sebuah kebutuhan. Website ini kami hadirkan sebagai sarana untuk menyampaikan informasi secara transparan, cepat dan akurat mengenai profil sekolah, program pendidikan, prestasi siswa, karya guru, serta berbagai kegiatan sekolah. Kami menyadari bahwa pendidikan adalah tanggung jawab bersama antara sekolah, orang tua, dan masyarakat. Oleh karena itu, melalui website ini kami berharap terjalin komunikasi yang lebih baik, sehingga dapat mendukung terciptanya lingkungan belajar yang kondusif, kreatif, dan berprestasi. Terima kasih kepada seluruh tim yang telah berkontribusi dalam pembuatan website ini. Semoga website ini memberikan manfaat dan menjadi media inspirasi bagi kita semua dalam memajukan dunia pendidikan.</p>
 
                     <p class="sambutan-greeting mb-0">Wassalamu'alaikum Warahmatullahi Wabarakatuh.</p>
+                    <div class="sambutan-thanks"><i class="bi bi-book-half"></i><div><strong>Terima Kasih</strong><span>Wassalamu’alaikum Wr. Wb.</span></div></div>
 
                     </div>
                 </div>
