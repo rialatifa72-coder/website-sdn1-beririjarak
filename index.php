@@ -1727,6 +1727,36 @@ url("guru.jpeg") center 43%/cover no-repeat}
 .quick-menu-heading span{width:35px}
 }
 
+
+/* DESAIN SAMBUTAN KEPALA SEKOLAH - elegan dan hangat */
+.sambutan-section{position:relative;overflow:hidden;padding:88px 0;background:linear-gradient(135deg,#f5f8fc 0%,#ffffff 52%,#edf3f8 100%)}
+.sambutan-section:before{content:"";position:absolute;width:360px;height:360px;left:-190px;top:80px;border:1px solid rgba(39,105,164,.13);border-radius:50%;box-shadow:0 0 0 35px rgba(39,105,164,.035),0 0 0 70px rgba(39,105,164,.025);pointer-events:none}
+.sambutan-section>.container{position:relative;z-index:1}
+.sambutan-section .section-label{display:inline-flex;align-items:center;gap:8px;padding:7px 15px;border-radius:30px;background:#e7f0f8;color:#28577f;letter-spacing:1.5px}
+.sambutan-section .section-title{font-size:clamp(27px,3vw,36px);color:#173b63;letter-spacing:-.7px;margin-top:12px}
+.sambutan-section .section-subtitle{color:#718096;margin-bottom:34px}
+.sambutan-card{grid-template-columns:minmax(240px,310px) minmax(0,1fr);gap:38px;align-items:center;padding:34px 38px;background:rgba(255,255,255,.94);border:1px solid #e4ebf3;border-radius:26px;box-shadow:0 20px 55px rgba(25,59,91,.10);position:relative;overflow:hidden}
+.sambutan-card:after{content:"";position:absolute;right:-75px;top:-90px;width:220px;height:220px;border-radius:50%;background:linear-gradient(135deg,rgba(84,143,190,.10),rgba(84,143,190,0));pointer-events:none}
+.sambutan-photo-column{position:relative;z-index:1;padding:10px}
+.sambutan-photo{height:370px;object-position:center 16%;border:6px solid #fff;border-radius:20px;box-shadow:0 15px 35px rgba(18,54,87,.18)}
+.sambutan-photo-caption{margin-top:17px;padding:14px 10px 4px;border-top:2px solid #dce8f2;color:#728196}
+.sambutan-photo-caption strong{font-size:17px;color:#173b63;line-height:1.5}
+.sambutan-photo-caption span:last-child{color:#52718d!important;font-size:13px!important}
+.sambutan-content{position:relative;z-index:1;padding:8px 4px}
+.sambutan-mark{width:56px;height:56px;margin-bottom:18px;border-radius:18px;background:linear-gradient(135deg,#e7f1fa,#f2f7fb);color:#3977a8;font-size:36px}
+.sambutan-body{font-size:15px;line-height:2;color:#53677c}
+.sambutan-body p{text-align:left;margin-bottom:18px}
+.sambutan-body .sambutan-greeting{margin-top:22px;padding-top:17px;border-top:1px solid #e5edf4;color:#24557e;font-weight:750}
+@media(max-width:767px){
+.sambutan-section{padding:65px 0}
+.sambutan-card{grid-template-columns:1fr;gap:22px;padding:22px 18px;border-radius:20px}
+.sambutan-photo-column{max-width:300px;width:100%;margin:0 auto}
+.sambutan-photo{height:340px}
+.sambutan-content{padding:0 3px}
+.sambutan-body{font-size:14px;line-height:1.85}
+.sambutan-section .section-subtitle{margin-bottom:25px}
+}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
