@@ -1675,7 +1675,7 @@ url("guru.jpeg") center 43%/cover no-repeat}
 .btn-outline-light-custom{border-radius:18px;padding:11px 21px;font-weight:600}
 .school-stats-section{margin-top:-34px;padding:0 0 16px}
 .school-stats-title{display:none}
-.school-stats-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;background:#fff;border:1px solid #e8eff8;border-radius:20px;box-shadow:0 12px 32px rgba(17,55,104,.12);padding:15px 12px}
+.school-stats-strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-items:center;background:#fff;border:1px solid #e8eff8;border-radius:20px;box-shadow:0 12px 32px rgba(17,55,104,.12);padding:15px 12px}
 .school-stat-item{min-width:0;display:flex;align-items:center;justify-content:center;gap:13px;padding:4px 12px;border-right:1px solid #dce5f0}
 .school-stat-item:last-child{border-right:0}
 .school-stat-item>i{font-size:32px;color:#2876d8;flex-shrink:0}
@@ -1716,7 +1716,7 @@ url("guru.jpeg") center 43%/cover no-repeat}
 .school-stats-strip{grid-template-columns:repeat(2,minmax(0,1fr));padding:10px 5px}
 .school-stat-item{justify-content:flex-start;border-right:0;border-bottom:1px solid #e5edf6;padding:9px 8px}
 .school-stat-item:nth-child(odd){border-right:1px solid #e5edf6}
-.school-stat-item:last-child{grid-column:1/-1;border-bottom:0;justify-content:center}
+.school-stat-item:last-child{border-bottom:1px solid #e5edf6}
 .school-stat-item>i{font-size:23px}
 .school-stat-item strong{font-size:16px}
 .school-stat-item span{font-size:10px}
@@ -1826,6 +1826,7 @@ url("guru.jpeg") center 43%/cover no-repeat}
     <div class="school-stat-item"><i class="bi bi-calendar3"></i><div><strong>1968</strong><span>Tahun Berdiri</span></div></div>
     <div class="school-stat-item"><i class="bi bi-people-fill"></i><div><strong>15</strong><span>Guru &amp; Tenaga Kependidikan</span></div></div>
     <div class="school-stat-item"><i class="bi bi-people-fill"></i><div><strong>211</strong><span>Peserta Didik</span></div></div>
+    <div class="school-stat-item"><i class="bi bi-journal-bookmark-fill"></i><div><strong>11</strong><span>Rombongan Belajar</span></div></div>
 </div>
 </div>
 </section>
