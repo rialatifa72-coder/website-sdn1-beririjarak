@@ -2015,8 +2015,8 @@ url("guru.jpeg") center 43%/cover no-repeat}
                     <div class="sambutan-mark"><i class="bi bi-quote"></i></div>
                     <div class="sambutan-body"><p class="sambutan-opening">Assalamu’alaikum Wr. Wb.</p><p>Dengan penuh rasa syukur, website resmi SD NEGERI 1 BERIRIJARAK dapat hadir sebagai jendela informasi dan komunikasi bagi seluruh warga sekolah dan masyarakat luas. Di era digital ini, keberadaan website sekolah bukan lagi sekadar pelengkap, melainkan sebuah kebutuhan. Website ini kami hadirkan sebagai sarana untuk menyampaikan informasi secara transparan, cepat dan akurat mengenai profil sekolah, program pendidikan, prestasi siswa, karya guru, serta berbagai kegiatan sekolah. Kami menyadari bahwa pendidikan adalah tanggung jawab bersama antara sekolah, orang tua, dan masyarakat. Oleh karena itu, melalui website ini kami berharap terjalin komunikasi yang lebih baik, sehingga dapat mendukung terciptanya lingkungan belajar yang kondusif, kreatif, dan berprestasi. Terima kasih kepada seluruh tim yang telah berkontribusi dalam pembuatan website ini. Semoga website ini memberikan manfaat dan menjadi media inspirasi bagi kita semua dalam memajukan dunia pendidikan.</p>
 
-                    <p class="sambutan-greeting mb-0">Wassalamu'alaikum Warahmatullahi Wabarakatuh.</p>
-                    <div class="sambutan-thanks"><i class="bi bi-book-half"></i><div><strong>Terima Kasih</strong><span>Wassalamu’alaikum Wr. Wb.</span></div></div>
+
+                    <div class="sambutan-thanks"><i class="bi bi-book-half"></i><div><strong>Terima Kasih</strong></div></div>
 
                     </div>
                 </div>
