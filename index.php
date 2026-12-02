@@ -1833,6 +1833,48 @@ url("guru.jpeg") center 43%/cover no-repeat}
 #fasilitas .section-subtitle{font-size:13px;padding:0 10px}
 }
 
+
+/* KONSISTENSI DESAIN SELURUH BAGIAN BERANDA SAMPAI PRESTASI */
+#visi-misi,#akademik,#ekstrakurikuler,#guru,#galeri,#prestasi{position:relative;overflow:hidden;padding:82px 0 88px}
+#visi-misi,#guru,#prestasi{background:linear-gradient(135deg,#f3f7fb 0%,#fff 55%,#edf4fa 100%)}
+#akademik,#ekstrakurikuler,#galeri{background:radial-gradient(ellipse at 8% 10%,rgba(120,174,215,.13),transparent 32%),linear-gradient(135deg,#fff 0%,#f1f6fb 100%)}
+#visi-misi .container,#akademik .container,#ekstrakurikuler .container,#guru .container,#galeri .container,#prestasi .container{position:relative;z-index:1}
+#visi-misi .section-label,#akademik .section-label,#ekstrakurikuler .section-label,#guru .section-label,#galeri .section-label,#prestasi .section-label{display:inline-flex;align-items:center;padding:8px 19px;border-radius:24px;background:#e4eef7;color:#285b85;font-size:12px;font-weight:800;letter-spacing:1px}
+#visi-misi .section-title,#akademik .section-title,#ekstrakurikuler .section-title,#guru .section-title,#galeri .section-title,#prestasi .section-title{font-size:clamp(28px,3.4vw,39px);font-weight:850;letter-spacing:-.6px;color:#173b63;margin:14px 0 10px}
+#visi-misi .section-subtitle,#akademik .section-subtitle,#ekstrakurikuler .section-subtitle,#guru .section-subtitle,#galeri .section-subtitle,#prestasi .section-subtitle{max-width:650px;margin:0 auto;color:#687d92;font-size:14px;line-height:1.8}
+#akademik .info-card,#galeri .info-card,#prestasi .news-card{height:100%;overflow:hidden;border:1px solid #e2eaf2!important;border-radius:22px!important;background:#fff;box-shadow:0 10px 30px rgba(22,58,94,.07)!important;transition:transform .28s ease,box-shadow .28s ease}
+#akademik .info-card:hover,#galeri .info-card:hover,#prestasi .news-card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(22,58,94,.13)!important}
+#akademik .info-card{padding:27px 24px;border-top:3px solid #7da9ce!important}
+#akademik .info-card h5,#galeri .info-card h5,#prestasi .news-card h5{color:#173b63;font-weight:800}
+#akademik .info-card p,#galeri .info-card p,#prestasi .news-card p{color:#687b8e;line-height:1.75;font-size:13px}
+#akademik .feature-icon{width:62px;height:62px;display:flex;align-items:center;justify-content:center;border-radius:19px;background:linear-gradient(135deg,#e2effa,#f2f7fc);color:#3476ad;font-size:29px;margin-bottom:18px}
+#akademik .program-pendidikan-gallery{margin:-27px -24px 20px}
+#akademik .program-pendidikan-photo{border-radius:0!important}
+#ekstrakurikuler .ekskul-card{border-radius:22px!important;box-shadow:0 10px 30px rgba(22,58,94,.08);border:1px solid #e2eaf2!important}
+#ekstrakurikuler .ekskul-card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(22,58,94,.14)}
+#guru .guru-item{padding:14px 14px 20px;border:1px solid #e2eaf2;border-radius:21px;background:#fff;box-shadow:0 9px 25px rgba(22,58,94,.07);transition:transform .25s ease,box-shadow .25s ease}
+#guru .guru-item:hover{transform:translateY(-6px);box-shadow:0 17px 32px rgba(22,58,94,.13)}
+#guru .guru-item img,#guru .guru-foto-placeholder{border-radius:16px}
+#guru .guru-item h5{color:#173b63;font-size:15px;font-weight:800;margin-top:15px}
+#guru .jabatan-guru{color:#6c8298;font-size:12px}
+#guru .guru-arrow{background:#245f91;color:#fff;border:0;box-shadow:0 6px 16px rgba(36,95,145,.2)}
+#galeri .gallery-image{width:100%;height:225px;object-fit:cover;border-radius:15px;transition:transform .4s ease}
+#galeri .info-card:hover .gallery-image{transform:scale(1.025)}
+#galeri .info-card{padding:14px!important}
+#prestasi .news-card img{height:220px;object-fit:cover;transition:transform .45s ease}
+#prestasi .news-card:hover img{transform:scale(1.035)}
+#prestasi .news-card .card-body{padding:21px}
+#prestasi .news-card small{display:inline-block;padding:5px 10px;border-radius:15px;background:#eaf2f9;color:#38698f!important;font-weight:700}
+#prestasi .news-card h5{font-size:17px;line-height:1.45}
+#prestasi .news-card p{font-size:13px;line-height:1.75}
+#visi-misi .vm-vision{border-color:#dce7f0}
+@media(max-width:767px){
+#visi-misi,#akademik,#ekstrakurikuler,#guru,#galeri,#prestasi{padding:62px 0}
+#visi-misi .section-title,#akademik .section-title,#ekstrakurikuler .section-title,#guru .section-title,#galeri .section-title,#prestasi .section-title{font-size:27px}
+#galeri .gallery-image{height:205px}
+#prestasi .news-card img{height:205px}
+}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
