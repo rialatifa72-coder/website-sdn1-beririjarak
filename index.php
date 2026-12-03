@@ -2048,7 +2048,7 @@ url("guru.jpeg") center 43%/cover no-repeat}
             <div class="profil-visual">
                 <div class="profil-decoration"></div>
                 <img class="profil-main-image"
-                     src="sekolah.jpg"
+                     src="sekolah.jpeg"
                      alt="Foto lingkungan SDN 1 Beririjarak">
                 <div class="profil-photo-overlay">
                     <div class="profil-overlay-icon"><i class="bi bi-mortarboard-fill"></i></div>
