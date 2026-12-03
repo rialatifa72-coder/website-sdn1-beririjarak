@@ -1928,6 +1928,21 @@ url("guru.jpeg") center 43%/cover no-repeat}
 }
 
 
+
+/* FOTO HERO DITAMPILKAN UTUH */
+.hero{
+    min-height:500px!important;
+    background-size:auto,100% 100%!important;
+    background-position:center,center center!important;
+    background-repeat:no-repeat!important;
+}
+@media(max-width:991px){
+    .hero{min-height:520px!important;background-size:auto,100% 100%!important;background-position:center,center center!important}
+}
+@media(max-width:575px){
+    .hero{min-height:540px!important;background-size:auto,100% 100%!important;background-position:center,center center!important}
+}
+
 /* BERANDA - PENYESUAIAN SESUAI REFERENSI GAMBAR */
 .school-topbar{background:linear-gradient(100deg,#0d3268,#174d91);color:#fff;font-size:13px;padding:10px 0}
 .school-topbar .container{display:flex;align-items:center;gap:32px}
