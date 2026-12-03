@@ -2048,8 +2048,8 @@ url("guru.jpeg") center 43%/cover no-repeat}
             <div class="profil-visual">
                 <div class="profil-decoration"></div>
                 <img class="profil-main-image"
-                     src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1200&q=90"
-                     alt="Ilustrasi lingkungan belajar di sekolah">
+                     src="sekolah.jpg"
+                     alt="Foto lingkungan SDN 1 Beririjarak">
                 <div class="profil-photo-overlay">
                     <div class="profil-overlay-icon"><i class="bi bi-mortarboard-fill"></i></div>
                     <div>
