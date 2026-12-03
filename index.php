@@ -2175,6 +2175,20 @@ linear-gradient(180deg,#f8fbff,#eaf3ff)!important}
 }
 
 
+
+/* PERBESAR FOTO GALERI SEKOLAH */
+#galeri .gallery-image{
+ width:100%!important;
+ height:235px!important;
+ object-fit:cover!important;
+ border-radius:15px!important;
+ display:block;
+}
+#galeri .info-card{overflow:hidden}
+@media(max-width:767px){
+ #galeri .gallery-image{height:190px!important}
+}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
