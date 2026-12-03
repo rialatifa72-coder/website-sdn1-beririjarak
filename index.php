@@ -2049,6 +2049,66 @@ linear-gradient(180deg,#f8fbff,#eaf3ff)!important}
  .quick-menu-more{grid-column:1/-1;min-height:auto;padding:12px 22px}
 }
 
+
+/* DESAIN BARU FASILITAS SEKOLAH */
+#fasilitas{
+ position:relative;overflow:hidden;padding:82px 0 96px!important;
+ background:
+  radial-gradient(circle at 8% 8%,rgba(91,157,224,.18),transparent 28%),
+  radial-gradient(circle at 92% 12%,rgba(117,183,235,.15),transparent 30%),
+  linear-gradient(145deg,#f5faff 0%,#eaf4ff 52%,#f9fcff 100%)!important;
+}
+#fasilitas:after{
+ content:"";position:absolute;left:-90px;bottom:-190px;width:420px;height:270px;
+ border-radius:50%;background:linear-gradient(145deg,rgba(35,105,183,.10),rgba(35,105,183,0));
+ pointer-events:none;
+}
+#fasilitas>.container{position:relative;z-index:1}
+#fasilitas .text-center.mb-5{margin-bottom:42px!important}
+#fasilitas .section-label{
+ display:inline-flex;align-items:center;gap:8px;padding:9px 22px!important;
+ border:1px solid #d4e6fa;background:#e3f0ff!important;color:#245c91!important;
+ border-radius:30px;font-size:11px;letter-spacing:1.2px;font-weight:850;
+}
+#fasilitas .section-label:before{content:"\f1ad";font-family:"bootstrap-icons";font-size:14px}
+#fasilitas .section-title{
+ color:#143b68!important;font-size:clamp(30px,4vw,43px)!important;
+ font-weight:900!important;letter-spacing:-1px;margin:16px 0 10px!important;
+}
+#fasilitas .section-subtitle{max-width:650px;margin:0 auto!important;color:#60758c!important;font-size:15px!important}
+#fasilitas .row.g-4{justify-content:center;row-gap:26px!important}
+#fasilitas .row.g-4>[class*="col-"]{display:flex}
+#fasilitas .ekskul-card{
+ width:100%;height:100%;display:flex;flex-direction:column;overflow:hidden;
+ border:1px solid #dce9f7!important;border-radius:23px!important;
+ background:#fff!important;box-shadow:0 10px 28px rgba(24,67,112,.10)!important;
+ transition:transform .3s ease,box-shadow .3s ease;
+}
+#fasilitas .ekskul-card:hover{transform:translateY(-7px);box-shadow:0 18px 36px rgba(24,67,112,.17)!important}
+#fasilitas .ekskul-cover{height:205px!important;flex-shrink:0;background:#dceafa}
+#fasilitas .ekskul-cover img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+#fasilitas .ekskul-card:hover .ekskul-cover img{transform:scale(1.055)}
+#fasilitas .ekskul-cover-shade{background:linear-gradient(180deg,rgba(7,35,70,.02) 28%,rgba(7,35,70,.70) 100%)!important}
+#fasilitas .ekskul-photo-count{top:14px;right:14px;left:auto;padding:8px 13px!important;border:1px solid #e7f0fa;background:rgba(255,255,255,.96)!important;color:#174b80!important;border-radius:24px;font-size:11px;font-weight:850}
+#fasilitas .ekskul-cover-title{left:20px;right:16px;bottom:17px}
+#fasilitas .ekskul-kicker{font-size:10px;letter-spacing:1.5px;color:#d7eaff!important;font-weight:850}
+#fasilitas .ekskul-cover-title h3{font-size:22px!important;color:#fff!important;font-weight:900!important;text-shadow:0 2px 10px rgba(0,0,0,.3);margin:5px 0 0}
+#fasilitas .ekskul-card-body{flex:1;padding:19px 20px 20px!important;background:#fff}
+#fasilitas .ekskul-card-body p{font-size:13px;line-height:1.7;color:#657b92;margin-bottom:14px}
+#fasilitas .ekskul-open-link{display:flex;align-items:center;justify-content:space-between;color:#205f9e;font-size:13px;font-weight:850}
+#fasilitas .ekskul-open-link i{font-size:21px;color:#fff;background:#174e8c;border-radius:50%;padding:4px;transition:transform .25s ease}
+#fasilitas .ekskul-card:hover .ekskul-open-link i{transform:translateX(4px)}
+#fasilitas .ekskul-cover-placeholder{height:100%;background:linear-gradient(135deg,#e5f1fc,#c9def2);color:#4d82b5}
+#fasilitas .modal-content{border:1px solid #e1ebf6!important;border-radius:22px!important;box-shadow:0 20px 55px rgba(13,44,78,.2)}
+#fasilitas .modal-header{background:linear-gradient(110deg,#143b68,#2165a5)!important}
+@media(max-width:767px){
+ #fasilitas{padding:58px 0 68px!important}
+ #fasilitas .section-title{font-size:29px!important}
+ #fasilitas .section-subtitle{font-size:13px!important;padding:0 12px}
+ #fasilitas .ekskul-cover{height:185px!important}
+ #fasilitas .ekskul-cover-title h3{font-size:19px!important}
+}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
