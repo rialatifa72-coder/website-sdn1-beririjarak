@@ -2285,6 +2285,19 @@ linear-gradient(180deg,#f8fbff,#eaf3ff)!important}
  #galeri:after,#prestasi:after{width:145px;height:38px;border-radius:0 38px 0 0}
 }
 
+
+/* AKSEN BIRU POJOK BAWAH EKSTRAKURIKULER */
+#ekstrakurikuler{isolation:isolate}
+#ekstrakurikuler:after{
+ content:"";position:absolute;left:0;bottom:0;width:230px;height:58px;
+ background:linear-gradient(115deg,#174d87,#0e3568);
+ border-radius:0 58px 0 0;z-index:0;pointer-events:none;
+}
+#ekstrakurikuler .container{position:relative;z-index:1}
+@media(max-width:767px){
+ #ekstrakurikuler:after{width:145px;height:38px;border-radius:0 38px 0 0}
+}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
