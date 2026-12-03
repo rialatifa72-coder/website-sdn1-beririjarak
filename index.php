@@ -1861,6 +1861,26 @@ url("guru.jpeg") center 43%/cover no-repeat}
 }
 
 
+
+/* PENYESUAIAN UKURAN FOTO SELURUH BAGIAN SAMBUTAN HINGGA PRESTASI */
+.sambutan-photo{height:360px}
+#fasilitas .ekskul-cover,#ekstrakurikuler .ekskul-cover{height:185px}
+#fasilitas .ekskul-card-body img,#ekstrakurikuler .ekskul-card-body img{max-height:165px;object-fit:cover}
+#fasilitas .modal-body img,#ekstrakurikuler .modal-body img{height:165px!important;object-fit:cover}
+#akademik .program-pendidikan-photo{height:145px;max-height:145px;object-fit:cover}
+#guru .guru-item img,#guru .guru-foto-placeholder{width:100%;height:175px;object-fit:cover}
+#galeri .gallery-image{height:155px}
+#prestasi .news-card img{width:100%;height:170px;object-fit:cover}
+@media(max-width:767px){
+ .sambutan-photo{height:300px}
+ #fasilitas .ekskul-cover,#ekstrakurikuler .ekskul-cover{height:165px}
+ #fasilitas .modal-body img,#ekstrakurikuler .modal-body img{height:145px!important}
+ #akademik .program-pendidikan-photo{height:125px;max-height:125px}
+ #guru .guru-item img,#guru .guru-foto-placeholder{height:155px}
+ #galeri .gallery-image{height:140px}
+ #prestasi .news-card img{height:150px}
+}
+
 /* KONSISTENSI DESAIN SELURUH BAGIAN BERANDA SAMPAI PRESTASI */
 #visi-misi,#akademik,#ekstrakurikuler,#guru,#galeri,#prestasi{position:relative;overflow:hidden;padding:82px 0 88px}
 #visi-misi,#guru,#prestasi{background:linear-gradient(135deg,#f3f7fb 0%,#fff 55%,#edf4fa 100%)}
