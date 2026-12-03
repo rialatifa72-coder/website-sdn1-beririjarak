@@ -1927,6 +1927,93 @@ url("guru.jpeg") center 43%/cover no-repeat}
 #prestasi .news-card img{height:205px}
 }
 
+
+/* BERANDA - PENYESUAIAN SESUAI REFERENSI GAMBAR */
+.school-topbar{background:linear-gradient(100deg,#0d3268,#174d91);color:#fff;font-size:13px;padding:10px 0}
+.school-topbar .container{display:flex;align-items:center;gap:32px}
+.school-topbar span{display:inline-flex;align-items:center;gap:9px}
+.school-topbar i{font-size:16px}
+.navbar{position:relative!important;top:auto!important;left:auto!important;width:100%!important;margin:0!important;padding:12px 0!important;border-radius:0!important;background:#fff!important;box-shadow:0 5px 20px rgba(19,54,95,.09)!important}
+.navbar-brand{color:#12345e!important;gap:13px}
+.logo-sekolah{width:68px;height:68px;border:0;padding:0;background:transparent}
+.brand-text strong{font-size:21px;color:#12345e;letter-spacing:-.4px}
+.brand-text small{font-size:14px;color:#435c78}
+.navbar .nav-link{color:#142c4d!important;font-size:14px;font-weight:700;padding:11px 13px!important}
+.navbar .nav-link:hover,.navbar .nav-link:focus{color:#176bd1!important;background:#edf5ff}
+.navbar .nav-item:first-child .nav-link{background:linear-gradient(120deg,#176bd1,#0751ae);color:#fff!important;border-radius:28px;padding-left:20px!important;padding-right:20px!important}
+.navbar .btn-primary{background:#edf4ff!important;color:#173b63!important;border:1px solid #d8e7fa!important;border-radius:50%;width:42px;height:42px;padding:8px!important}
+.hero{min-height:455px!important;padding:0!important;align-items:center;background:
+linear-gradient(90deg,rgba(237,246,255,.98) 0%,rgba(237,246,255,.94) 34%,rgba(237,246,255,.48) 53%,rgba(237,246,255,.02) 74%),
+url("guru.jpeg") center 43%/cover no-repeat!important;color:#12345e!important}
+.hero-content{padding:58px 0 75px!important;max-width:670px}
+.hero-school-badge{display:none!important}
+.hero h1{max-width:650px!important;color:#12345e!important;font-size:clamp(30px,3.2vw,46px)!important;line-height:1.18!important;font-weight:900!important;letter-spacing:-1px}
+.hero-title-animate,.hero-title-animate .hero-word{-webkit-text-fill-color:#12345e!important;color:#12345e!important}
+.hero-title-animate .hero-word:nth-of-type(n+3){-webkit-text-fill-color:#176bd1!important;color:#176bd1!important}
+.hero-tagline{max-width:480px!important;color:#173b63!important;font-size:17px!important;font-weight:700!important;line-height:1.45!important;margin-top:18px!important;font-style:italic}
+.school-stats-section{margin-top:-42px!important;position:relative;z-index:5;padding-bottom:12px!important}
+.school-stats-strip{background:rgba(255,255,255,.98)!important;border:1px solid #e3edf9!important;border-radius:24px!important;box-shadow:0 12px 32px rgba(20,59,104,.13)!important;padding:16px 12px!important}
+.school-stat-item>i{color:#176bd1!important}
+.school-stat-item:nth-child(2)>i{color:#efa51c!important}
+.school-stat-item strong{color:#173b63!important}
+.quick-menu-section{padding:15px 0 62px!important;background:
+radial-gradient(ellipse at 8% 95%,rgba(91,158,228,.16),transparent 30%),
+radial-gradient(ellipse at 95% 5%,rgba(91,158,228,.12),transparent 28%),
+linear-gradient(180deg,#f8fbff,#eaf3ff)!important}
+.quick-menu-heading{gap:18px!important;color:#12345e!important}
+.quick-menu-heading span{width:100px!important;height:2px!important;background:linear-gradient(90deg,transparent,#2876d8)!important}
+.quick-menu-heading span:last-child{background:linear-gradient(90deg,#2876d8,transparent)!important}
+.quick-menu-heading h2{font-size:32px!important;font-weight:900!important}
+.quick-menu-subtitle{font-size:15px!important;color:#405b7b!important;margin:5px 0 25px!important}
+.quick-menu-grid{grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:13px!important;max-width:100%!important;align-items:stretch}
+.quick-menu-card{min-height:175px!important;padding:14px 12px!important;justify-content:center!important;gap:8px!important;border-radius:22px!important;background:rgba(255,255,255,.94)!important;border:1px solid #e2ecfa!important;box-shadow:0 8px 22px rgba(28,75,132,.10)!important}
+.quick-menu-card:hover{transform:translateY(-7px)!important;box-shadow:0 15px 28px rgba(28,75,132,.16)!important}
+.quick-menu-icon{width:58px;height:58px!important;border-radius:50%;background:#eaf2ff;color:#176bd1!important;font-size:32px!important}
+.quick-menu-icon.icon-gold{background:#fff4e3;color:#efa51c!important}
+.quick-menu-icon.icon-teal{background:#e5f8fb;color:#12a7ba!important}
+.quick-menu-card strong{font-size:15px!important;color:#142f56!important;line-height:1.25}
+.quick-menu-card small{font-size:12px;color:#506782;line-height:1.45}
+.quick-menu-more{align-self:center;justify-self:center;display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:28px;background:linear-gradient(120deg,#176bd1,#0c4c9d);color:#fff;text-decoration:none;font-size:13px;font-weight:800;white-space:nowrap;box-shadow:0 8px 20px rgba(20,78,151,.18);transition:.25s}
+.quick-menu-more:hover{color:#fff;transform:translateY(-3px);box-shadow:0 12px 24px rgba(20,78,151,.25)}
+@media(max-width:1100px){.quick-menu-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}.quick-menu-more{min-height:100px}}
+@media(max-width:991px){
+ .school-topbar .container{gap:16px;flex-wrap:wrap}
+ .navbar{padding:10px 0!important}
+ .navbar-collapse{background:#fff!important;border:1px solid #e5edf7;box-shadow:0 10px 25px rgba(15,45,85,.08);padding:12px 15px;margin-top:10px;border-radius:15px}
+ .hero{min-height:490px!important;background-position:60% center!important}
+ .hero-content{padding:65px 0 75px!important}
+ .quick-menu-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+@media(max-width:575px){
+ .school-topbar{font-size:10px;padding:8px 0}
+ .school-topbar .container{gap:6px;flex-direction:column;align-items:flex-start}
+ .logo-sekolah{width:48px;height:48px}
+ .brand-text strong{font-size:15px}
+ .brand-text small{font-size:11px}
+ .hero{min-height:520px!important;background-position:65% center!important}
+ .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(237,246,255,.96),rgba(237,246,255,.76) 65%,rgba(237,246,255,.2))}
+ .hero-content{position:relative;padding:58px 0 78px!important}
+ .hero h1{font-size:29px!important;max-width:100%!important}
+ .hero-tagline{font-size:14px!important}
+ .school-stats-section{margin-top:-28px!important;padding-left:12px;padding-right:12px}
+ .school-stats-strip{grid-template-columns:repeat(2,minmax(0,1fr))!important;padding:10px 6px!important}
+ .school-stat-item{justify-content:flex-start;border-right:0;border-bottom:1px solid #e5edf6;padding:9px 8px}
+ .school-stat-item:nth-child(odd){border-right:1px solid #e5edf6}
+ .school-stat-item:last-child{border-bottom:0}
+ .school-stat-item>i{font-size:22px}
+ .school-stat-item strong{font-size:15px}
+ .school-stat-item span{font-size:10px}
+ .quick-menu-section{padding:24px 0 42px!important}
+ .quick-menu-heading h2{font-size:24px!important}
+ .quick-menu-heading span{width:34px!important}
+ .quick-menu-subtitle{font-size:12px!important}
+ .quick-menu-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}
+ .quick-menu-card{min-height:155px!important;padding:12px 8px!important}
+ .quick-menu-card strong{font-size:13px!important}
+ .quick-menu-card small{font-size:11px}
+ .quick-menu-more{grid-column:1/-1;min-height:auto;padding:12px 22px}
+}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1935,15 +2022,23 @@ url("guru.jpeg") center 43%/cover no-repeat}
 
 <body>
 
+<!-- BAR INFORMASI ATAS -->
+<div class="school-topbar">
+  <div class="container">
+    <span><i class="bi bi-envelope-fill"></i> sdn1beririjarak661@gmail.com</span>
+    <span><i class="bi bi-geo-alt-fill"></i> Beririjarak, Wanasaba, Lombok Timur</span>
+  </div>
+</div>
+
 <!-- NAVBAR -->
-<nav class="navbar navbar-expand-lg navbar-dark">
+<nav class="navbar navbar-expand-lg navbar-light">
 <div class="container">
 
 <a class="navbar-brand" href="#beranda">
     <img src="logo.jpeg" alt="" class="logo-sekolah">
     <span class="brand-text">
         <strong>SDN 1 BERIRIJARAK</strong>
-        <small>Sekolah Dasar Negeri</small>
+        <small>Kab. Lombok Timur, NTB</small>
     </span>
 </a>
 
@@ -2004,10 +2099,9 @@ url("guru.jpeg") center 43%/cover no-repeat}
 <h1 class="hero-title-animate"><span class="hero-word" style="--word-delay: 0.00s">MENCETAK</span> <span class="hero-word" style="--word-delay: 0.55s">GENERASI</span> <span class="hero-word" style="--word-delay: 1.10s">CIKAL,</span> <span class="hero-word" style="--word-delay: 1.65s">CERDAS,</span> <span class="hero-word" style="--word-delay: 2.20s">BERIMAN,</span> <span class="hero-word" style="--word-delay: 2.75s">KREATIF,</span> <span class="hero-word" style="--word-delay: 3.30s">AMANAH,</span> <span class="hero-word" style="--word-delay: 3.85s">DAN</span> <span class="hero-word" style="--word-delay: 4.40s">PEDULI</span> <span class="hero-word" style="--word-delay: 4.95s">LINGKUNGAN</span></h1>
 
 
-<p class="mt-4 mb-4 hero-tagline">Bersama kita wujudkan pendidikan yang berkualitas<br>untuk masa depan yang lebih baik.</p>
+<p class="mt-4 mb-4 hero-tagline">“Pendidikan Berkualitas untuk<br>Masa Depan yang Lebih Baik”</p>
 
-<a href="#profil" class="btn-utama me-2 mb-2">Kenali Sekolah Kami <i class="bi bi-arrow-right ms-2"></i></a>
-<a href="#galeri" class="btn-outline-light-custom mb-2"><i class="bi bi-image me-2"></i>Lihat Galeri</a>
+
 
 
 
@@ -2035,15 +2129,15 @@ url("guru.jpeg") center 43%/cover no-repeat}
 <!-- MENU UTAMA -->
 <section class="quick-menu-section">
 <div class="container">
-    <div class="quick-menu-heading"><span></span><h2>Menu Utama</h2><span></span></div>
-    <p class="quick-menu-subtitle">Akses cepat untuk informasi yang Anda butuhkan</p>
+    <div class="quick-menu-heading"><span></span><h2>Program Pendidikan</h2><span></span></div>
+    <p class="quick-menu-subtitle">Kami berkomitmen memberikan pendidikan terbaik melalui berbagai program unggulan</p>
     <div class="quick-menu-grid">
-        <a class="quick-menu-card" href="#guru"><span class="quick-menu-icon"><i class="bi bi-person-video3"></i></span><strong>Data Guru</strong></a>
-        <a class="quick-menu-card" href="login.php"><span class="quick-menu-icon"><i class="bi bi-people-fill"></i></span><strong>Data Siswa</strong></a>
-        <a class="quick-menu-card" href="#prestasi"><span class="quick-menu-icon"><i class="bi bi-trophy-fill"></i></span><strong>Prestasi Sekolah</strong></a>
-        <a class="quick-menu-card" href="#galeri"><span class="quick-menu-icon"><i class="bi bi-images"></i></span><strong>Galeri Foto</strong></a>
-        <a class="quick-menu-card" href="#ekstrakurikuler"><span class="quick-menu-icon"><i class="bi bi-tent-fill"></i></span><strong>Ekstrakurikuler</strong></a>
-        <a class="quick-menu-card" href="#fasilitas"><span class="quick-menu-icon"><i class="bi bi-house-heart-fill"></i></span><strong>Fasilitas Sekolah</strong></a>
+        <a class="quick-menu-card" href="#akademik"><span class="quick-menu-icon"><i class="bi bi-mortarboard-fill"></i></span><strong>Pembelajaran<br>di Kelas</strong><small>Pembelajaran aktif dan menyenangkan</small></a>
+        <a class="quick-menu-card" href="#ekstrakurikuler"><span class="quick-menu-icon icon-gold"><i class="bi bi-palette-fill"></i></span><strong>Ekstrakurikuler</strong><small>Mengembangkan bakat dan minat siswa</small></a>
+        <a class="quick-menu-card" href="#prestasi"><span class="quick-menu-icon icon-gold"><i class="bi bi-trophy-fill"></i></span><strong>Prestasi Sekolah</strong><small>Meraih prestasi di berbagai bidang</small></a>
+        <a class="quick-menu-card" href="#media-pembelajaran"><span class="quick-menu-icon icon-teal"><i class="bi bi-book-half"></i></span><strong>Media Pembelajaran</strong><small>Akses belajar digital yang interaktif</small></a>
+        <a class="quick-menu-card" href="#fasilitas"><span class="quick-menu-icon icon-gold"><i class="bi bi-building-fill"></i></span><strong>Fasilitas Sekolah</strong><small>Sarana lengkap untuk mendukung belajar</small></a>
+        <a class="quick-menu-more" href="#akademik">Lihat Semua <i class="bi bi-arrow-right"></i></a>
     </div>
 </div>
 </section>
