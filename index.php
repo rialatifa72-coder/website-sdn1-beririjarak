@@ -2056,13 +2056,6 @@ url("guru.jpeg") center 43%/cover no-repeat}
                 <img class="profil-main-image"
                      src="sekolah.jpeg"
                      alt="Foto lingkungan SDN 1 Beririjarak">
-                <div class="profil-photo-overlay">
-                    <div class="profil-overlay-icon"><i class="bi bi-mortarboard-fill"></i></div>
-                    <div>
-                        <h4>SDN 1 Beririjarak</h4>
-                        <p>Tempat tumbuh, belajar, dan meraih cita-cita</p>
-                    </div>
-                </div>
             </div>
         </div>
 
