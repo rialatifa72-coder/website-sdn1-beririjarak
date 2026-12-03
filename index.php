@@ -2189,6 +2189,88 @@ linear-gradient(180deg,#f8fbff,#eaf3ff)!important}
  #galeri .gallery-image{height:190px!important}
 }
 
+
+/* GALERI DAN PRESTASI MENGIKUTI GAYA KARTU FASILITAS */
+#galeri,#prestasi{
+ position:relative;overflow:hidden;
+ background:
+  radial-gradient(circle at 9% 10%,rgba(255,255,255,.96),transparent 30%),
+  radial-gradient(circle at 92% 12%,rgba(180,218,245,.48),transparent 32%),
+  linear-gradient(145deg,#edf6ff 0%,#f9fcff 52%,#e8f3fd 100%)!important;
+}
+#galeri .container,#prestasi .container{position:relative;z-index:1}
+#galeri .text-center.mb-5,#prestasi .text-center.mb-5{margin-bottom:28px!important}
+#galeri .section-label,#prestasi .section-label{
+ display:inline-flex;align-items:center;padding:7px 16px!important;
+ border:1px solid #d2e4f6;background:#e5f1ff!important;color:#245b91!important;
+ border-radius:24px;font-size:10px;letter-spacing:.8px;font-weight:850;
+}
+#galeri .section-title,#prestasi .section-title{
+ color:#143b68!important;font-size:clamp(27px,3vw,36px)!important;
+ font-weight:900!important;letter-spacing:-.7px;margin:11px 0 7px!important;
+}
+#galeri .section-subtitle,#prestasi .section-subtitle{
+ max-width:650px;margin:0 auto!important;color:#647b92!important;font-size:13px!important;
+}
+#galeri .row.g-4,#prestasi .row.g-4{
+ display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));
+ gap:17px!important;margin:0!important;
+}
+#galeri .row.g-4>[class*="col-"],#prestasi .row.g-4>[class*="col-"]{
+ width:auto!important;max-width:none!important;padding:0!important;display:flex;
+}
+#galeri .info-card,#prestasi .news-card{
+ width:100%;height:100%;overflow:hidden;display:flex;flex-direction:column;
+ border:1px solid #d8e6f4!important;border-radius:16px!important;
+ background:#fff!important;box-shadow:0 6px 18px rgba(25,66,108,.10)!important;
+ transition:transform .25s ease,box-shadow .25s ease;
+}
+#galeri .info-card:hover,#prestasi .news-card:hover{
+ transform:translateY(-5px);box-shadow:0 13px 25px rgba(25,66,108,.16)!important;
+}
+#galeri .gallery-image{
+ width:100%!important;height:190px!important;object-fit:cover!important;
+ display:block;border-radius:0!important;transition:transform .45s ease;
+}
+#galeri .info-card:hover .gallery-image{transform:scale(1.045)}
+#galeri .info-card h5{
+ color:#183e68!important;font-size:13px!important;line-height:1.4;
+ font-weight:850!important;margin:11px 12px 4px!important;
+}
+#galeri .info-card small{margin:0 12px;color:#39836f!important;font-size:10px}
+#galeri .info-card p{margin:7px 12px 13px!important;color:#718296!important;font-size:10px;line-height:1.5}
+#prestasi .news-card>img,#prestasi .news-card>.d-flex{
+ width:100%!important;height:190px!important;min-height:190px;object-fit:cover!important;
+ border-radius:0!important;flex-shrink:0;
+}
+#prestasi .news-card .card-body{
+ display:grid;grid-template-columns:30px minmax(0,1fr);column-gap:9px;
+ align-content:start;padding:12px!important;flex:1;
+}
+#prestasi .news-card .card-body:before{
+ content:"\f091";font-family:"bootstrap-icons";width:28px;height:28px;
+ border-radius:9px;background:#e8f2ff;color:#205b98;
+ display:grid;place-items:center;font-size:14px;grid-row:1 / span 3;
+}
+#prestasi .news-card small{grid-column:2;display:inline-block;width:max-content;
+ padding:3px 8px;border-radius:14px;background:#eaf3fc;color:#39836f!important;
+ font-size:9px;font-weight:750;margin-bottom:4px}
+#prestasi .news-card h5{grid-column:2;color:#183e68!important;font-size:13px!important;
+ line-height:1.4;font-weight:850!important;margin:0 0 5px!important}
+#prestasi .news-card p{grid-column:2;color:#718296!important;font-size:10px!important;
+ line-height:1.5;margin:0!important}
+#galeri .info-card:after,#prestasi .news-card:after{content:"";height:3px;width:100%;
+ background:linear-gradient(90deg,#1d5b98,#8ec4ed);margin-top:auto}
+@media(max-width:767px){
+ #galeri,#prestasi{padding-top:48px!important;padding-bottom:55px!important}
+ #galeri .row.g-4,#prestasi .row.g-4{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px!important}
+ #galeri .gallery-image,#prestasi .news-card>img,#prestasi .news-card>.d-flex{height:155px!important;min-height:155px}
+ #galeri .info-card h5,#prestasi .news-card h5{font-size:11px!important}
+}
+@media(max-width:390px){
+ #galeri .row.g-4,#prestasi .row.g-4{grid-template-columns:1fr}
+}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
