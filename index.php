@@ -2140,13 +2140,13 @@ linear-gradient(180deg,#f8fbff,#eaf3ff)!important}
 #fasilitas .row.g-4{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px!important;margin:0!important}
 #fasilitas .row.g-4>[class*="col-"]{width:auto!important;max-width:none!important;padding:0!important;display:flex}
 #fasilitas .ekskul-card{
- width:100%;height:100%;display:grid!important;grid-template-columns:1fr;grid-template-rows:92px auto;
+ width:100%;height:100%;display:grid!important;grid-template-columns:1fr;grid-template-rows:180px auto;
  overflow:hidden;border:1px solid #d8e6f4!important;border-radius:14px!important;
  background:#fff!important;box-shadow:0 5px 15px rgba(25,66,108,.10)!important;
  transition:transform .25s ease,box-shadow .25s ease;
 }
 #fasilitas .ekskul-card:hover{transform:translateY(-4px);box-shadow:0 12px 22px rgba(25,66,108,.16)!important}
-#fasilitas .ekskul-cover{height:92px!important;min-height:92px;position:relative;overflow:hidden;background:#dceafa}
+ #fasilitas .ekskul-cover{height:180px!important;min-height:180px;position:relative;overflow:hidden;background:#dceafa}
 #fasilitas .ekskul-cover img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
 #fasilitas .ekskul-card:hover .ekskul-cover img{transform:scale(1.045)}
 #fasilitas .ekskul-cover-placeholder{height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#e6f1fc,#c7def4);color:#3974ad;font-size:26px}
@@ -2165,8 +2165,8 @@ linear-gradient(180deg,#f8fbff,#eaf3ff)!important}
  #fasilitas .section-title{font-size:25px!important}
  #fasilitas .section-subtitle{font-size:11px!important}
  #fasilitas .row.g-4{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px!important}
- #fasilitas .ekskul-card{grid-template-rows:82px auto}
- #fasilitas .ekskul-cover{height:82px!important;min-height:82px}
+ #fasilitas .ekskul-card{grid-template-rows:150px auto}
+ #fasilitas .ekskul-cover{height:150px!important;min-height:150px}
  #fasilitas .facility-info-text h3{font-size:10px!important}
  #fasilitas .facility-info-text p{font-size:7px}
 }
