@@ -1862,6 +1862,12 @@ url("guru.jpeg") center 43%/cover no-repeat}
 
 
 
+
+/* UKURAN FOTO PROFIL SEKOLAH DIPERKECIL */
+.profil-modern .profil-main-image{height:450px;max-height:450px;object-fit:cover}
+@media(max-width:991px){.profil-modern .profil-main-image{height:380px;max-height:380px}}
+@media(max-width:575px){.profil-modern .profil-main-image{height:270px;max-height:270px}}
+
 /* PENYESUAIAN UKURAN FOTO SELURUH BAGIAN SAMBUTAN HINGGA PRESTASI */
 .sambutan-photo{height:360px}
 #fasilitas .ekskul-cover,#ekstrakurikuler .ekskul-cover{height:185px}
