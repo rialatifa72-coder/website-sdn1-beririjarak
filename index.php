@@ -1978,7 +1978,7 @@ url("guru.jpeg") center 43%/cover no-repeat}
 .navbar .nav-item:first-child .nav-link{background:linear-gradient(120deg,#176bd1,#0751ae);color:#fff!important;border-radius:28px;padding-left:20px!important;padding-right:20px!important}
 .navbar .btn-primary{background:#edf4ff!important;color:#173b63!important;border:1px solid #d8e7fa!important;border-radius:50%;width:42px;height:42px;padding:8px!important}
 .hero{min-height:455px!important;padding:0!important;align-items:center;background:
-linear-gradient(90deg,rgba(17,42,76,.22) 0%,rgba(17,42,76,.15) 34%,rgba(17,42,76,.06) 53%,rgba(17,42,76,0) 74%),
+linear-gradient(90deg,rgba(237,246,255,.94) 0%,rgba(237,246,255,.82) 23%,rgba(237,246,255,.32) 39%,rgba(237,246,255,0) 56%),
 url("guru.jpeg") center 43%/cover no-repeat!important;color:#12345e!important}
 .hero-content{padding:58px 0 75px!important;max-width:670px}
 .hero-school-badge{display:none!important}
@@ -2026,7 +2026,7 @@ linear-gradient(180deg,#f8fbff,#eaf3ff)!important}
  .brand-text strong{font-size:15px}
  .brand-text small{font-size:11px}
  .hero{min-height:520px!important;background-position:65% center!important}
- .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,42,76,.24),rgba(17,42,76,.14) 65%,rgba(17,42,76,.04))}
+ .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(237,246,255,.88) 0%,rgba(237,246,255,.64) 48%,rgba(237,246,255,.12) 100%)}
  .hero-content{position:relative;padding:58px 0 78px!important}
  .hero h1{font-size:29px!important;max-width:100%!important}
  .hero-tagline{font-size:14px!important}
