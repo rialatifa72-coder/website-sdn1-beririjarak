@@ -2324,6 +2324,26 @@ linear-gradient(180deg,#f8fbff,#eaf3ff)!important}
  #guru:after{width:145px;height:38px;border-radius:0 38px 0 0}
 }
 
+
+/* PENYEGARAN KARTU FOTO GURU: BENTUK LEBIH MODERN, TANPA AKSEN KUNING */
+#guru .guru-item{
+ border:1px solid #dce9f6!important;
+ border-radius:22px!important;
+ background:linear-gradient(145deg,#fff 0%,#f7fbff 100%)!important;
+ box-shadow:0 8px 22px rgba(25,65,105,.08)!important;
+}
+#guru .guru-item img,#guru .guru-foto-placeholder{
+ border:2px solid #c6dcef!important;
+ border-radius:22px 22px 22px 7px!important;
+ background:#edf5fc!important;
+ box-shadow:0 5px 15px rgba(35,88,135,.10)!important;
+}
+#guru .guru-item:hover img{
+ border-color:#82afd6!important;
+}
+#guru .guru-item h5{color:#173b63!important}
+#guru .guru-item .jabatan-guru{color:#66829d!important}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
