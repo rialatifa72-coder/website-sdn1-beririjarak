@@ -1929,6 +1929,26 @@ url("guru.jpeg") center 43%/cover no-repeat}
 
 
 
+
+/* KURANGI PUTIH PADA FOTO HERO AGAR FOTO GURU JELAS */
+.hero{
+    background-image:
+      linear-gradient(90deg,
+        rgba(237,246,255,.62) 0%,
+        rgba(237,246,255,.48) 32%,
+        rgba(237,246,255,.20) 52%,
+        rgba(237,246,255,.02) 74%),
+      url("guru.jpeg")!important;
+}
+@media(max-width:575px){
+    .hero:before{
+        background:linear-gradient(90deg,
+          rgba(237,246,255,.76) 0%,
+          rgba(237,246,255,.52) 55%,
+          rgba(237,246,255,.12) 100%)!important;
+    }
+}
+
 /* FOTO HERO DITAMPILKAN UTUH */
 .hero{
     min-height:500px!important;
