@@ -1305,6 +1305,32 @@ body {
 
 .program-pendidikan-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:18px}.program-pendidikan-gallery .program-pendidikan-photo{height:145px;margin:0}.program-pendidikan-gallery .program-pendidikan-photo:only-child{grid-column:1/-1;height:190px}
 
+
+/* DESAIN BARU PROGRAM PENDIDIKAN */
+#akademik{position:relative;overflow:hidden;padding:88px 0 96px;background:radial-gradient(ellipse at 8% 92%,rgba(93,164,237,.16),transparent 28%),radial-gradient(ellipse at 95% 12%,rgba(125,184,244,.14),transparent 30%),linear-gradient(180deg,#f8fbff 0%,#edf5ff 100%)}
+#akademik:before,#akademik:after{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:rgba(93,158,226,.07);pointer-events:none}
+#akademik:before{left:-155px;top:20px}#akademik:after{right:-165px;bottom:5px}
+#akademik>.container{position:relative;z-index:1}
+#akademik .program-heading{position:relative;margin-bottom:38px!important}
+#akademik .program-heading-icon{width:48px;height:34px;margin:0 auto 8px;display:flex;align-items:center;justify-content:center;color:#176bd1;font-size:25px;border-bottom:2px solid #a9cfff}
+#akademik .program-heading .section-label{display:inline-block;margin-bottom:7px;color:#2869ad;background:#e4f0ff;border:1px solid #d4e6ff;border-radius:30px;padding:5px 15px;font-size:12px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase}
+#akademik .program-heading .section-title{display:flex;align-items:center;justify-content:center;gap:18px;color:#12345e;font-weight:850;margin:0 0 8px;font-size:clamp(27px,3vw,36px)}
+#akademik .program-heading .section-title:before,#akademik .program-heading .section-title:after{content:"";width:clamp(35px,8vw,105px);height:2px;background:linear-gradient(90deg,transparent,#4d91e8)}
+#akademik .program-heading .section-title:after{background:linear-gradient(90deg,#4d91e8,transparent)}
+#akademik .program-heading .section-subtitle{max-width:720px;margin:0 auto;color:#506782;font-size:15px}
+#akademik .row.g-4{justify-content:center;row-gap:22px!important}
+#akademik .program-card{min-height:220px;padding:25px 20px 22px!important;text-align:center;border:1px solid #e0ebfa!important;border-radius:23px!important;background:rgba(255,255,255,.94)!important;box-shadow:0 9px 25px rgba(37,83,137,.09)!important}
+#akademik .program-card .feature-icon{width:62px;height:62px;margin:0 auto 15px;display:flex;align-items:center;justify-content:center;border-radius:50%;font-size:29px;color:#176bd1;background:#e8f1ff}
+#akademik .program-card:nth-child(3n+2) .feature-icon{color:#e99a18;background:#fff3df}
+#akademik .program-card:nth-child(3n) .feature-icon{color:#13a6b9;background:#e3f8fb}
+#akademik .program-card h5{color:#17365e;font-size:17px;font-weight:850;margin:0 0 9px}
+#akademik .program-card p{color:#62758d;font-size:14px;line-height:1.65;margin:0}
+#akademik .program-card .program-pendidikan-gallery{margin:-25px -20px 18px!important;padding:12px 12px 0}
+#akademik .program-card .program-pendidikan-photo{height:105px!important;border-radius:13px!important}
+@media(min-width:992px){#akademik .row.g-4>[class*="col-"]{flex:0 0 20%;max-width:20%}}
+@media(max-width:991px){#akademik{padding:70px 0}#akademik .row.g-4>[class*="col-"]{flex:0 0 50%;max-width:50%}}
+@media(max-width:575px){#akademik{padding:55px 0}#akademik .row.g-4>[class*="col-"]{flex:0 0 100%;max-width:100%}#akademik .program-heading .section-title{gap:8px;font-size:25px}#akademik .program-heading .section-title:before,#akademik .program-heading .section-title:after{width:25px}#akademik .program-card{min-height:0;padding:22px 18px!important}}
+
 /* Animasi card Program Pendidikan */
 #akademik .program-card{
     position:relative;
@@ -2288,13 +2314,11 @@ url("guru.jpeg") center 43%/cover no-repeat}
 <section class="section" id="akademik">
 <div class="container">
 
-<div class="text-center mb-5">
+<div class="text-center mb-5 program-heading">
+    <div class="program-heading-icon"><i class="bi bi-book-half"></i></div>
     <span class="section-label">Akademik</span>
     <h2 class="section-title">Program Pendidikan</h2>
-    <p class="section-subtitle">
-        Kegiatan pendidikan yang mendukung pengetahuan,
-        keterampilan, dan karakter siswa.
-    </p>
+    <p class="section-subtitle">Kami berkomitmen memberikan pendidikan terbaik melalui berbagai program unggulan.</p>
 </div>
 
 <div class="row g-4">
@@ -2316,9 +2340,8 @@ foreach ($programTampil as $program):
      <img src="<?= aman($fotoProgram) ?>" alt="<?= aman($program["judul"]) ?>" class="program-pendidikan-photo" loading="lazy">
     <?php endif; endforeach; ?>
    </div>
-  <?php else: ?>
-   <div class="feature-icon"><i class="bi <?= aman($program["ikon"] ?? "bi-mortarboard-fill") ?>"></i></div>
   <?php endif; ?>
+  <div class="feature-icon"><i class="bi <?= aman($program["ikon"] ?? "bi-mortarboard-fill") ?>"></i></div>
   <h5><?= aman($program["judul"]) ?></h5>
   <p><?= aman($program["deskripsi"]) ?></p>
  </div>
