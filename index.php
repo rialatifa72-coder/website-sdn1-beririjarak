@@ -2174,6 +2174,135 @@ linear-gradient(180deg,#f8fbff,#eaf3ff)!important}
  #fasilitas .row.g-4{grid-template-columns:1fr}
 }
 
+
+/* PENYERAGAMAN DESAIN SAMBUTAN SAMPAI PRESTASI - BAGIAN GURU TIDAK DIUBAH */
+#sambutan,#visi-misi,#akademik,#ekstrakurikuler,#galeri,#prestasi{
+ position:relative;overflow:hidden;
+}
+#sambutan,#akademik,#prestasi{
+ background:
+  radial-gradient(circle at 8% 12%,rgba(173,210,241,.28),transparent 30%),
+  linear-gradient(145deg,#f4f9ff 0%,#ffffff 52%,#edf5fd 100%)!important;
+}
+#visi-misi,#ekstrakurikuler,#galeri{
+ background:
+  radial-gradient(circle at 92% 8%,rgba(173,210,241,.24),transparent 28%),
+  linear-gradient(145deg,#eaf4ff 0%,#f7fbff 55%,#e8f2fc 100%)!important;
+}
+#sambutan .container,#visi-misi .container,#akademik .container,
+#ekstrakurikuler .container,#galeri .container,#prestasi .container{
+ position:relative;z-index:1;
+}
+#sambutan .text-center.mb-5,#visi-misi .text-center.mb-5,
+#akademik .text-center.mb-5,#ekstrakurikuler .text-center.mb-5,
+#galeri .text-center.mb-5,#prestasi .text-center.mb-5{margin-bottom:30px!important}
+#sambutan .section-label,#visi-misi .section-label,#akademik .section-label,
+#ekstrakurikuler .section-label,#galeri .section-label,#prestasi .section-label{
+ display:inline-flex;align-items:center;padding:7px 16px!important;
+ border:1px solid #d2e4f6;background:#e5f1ff!important;color:#245b91!important;
+ border-radius:24px;font-size:10px;letter-spacing:.8px;font-weight:850;
+}
+#sambutan .section-title,#visi-misi .section-title,#akademik .section-title,
+#ekstrakurikuler .section-title,#galeri .section-title,#prestasi .section-title{
+ color:#143b68!important;font-size:clamp(26px,3.2vw,36px)!important;
+ font-weight:900!important;letter-spacing:-.7px;margin:11px 0 7px!important;
+}
+#sambutan .section-subtitle,#visi-misi .section-subtitle,#akademik .section-subtitle,
+#ekstrakurikuler .section-subtitle,#galeri .section-subtitle,#prestasi .section-subtitle{
+ max-width:680px;margin:0 auto!important;color:#647b92!important;font-size:13px!important;line-height:1.65;
+}
+/* Sambutan kepala sekolah */
+#sambutan .sambutan-card{
+ overflow:hidden;border:1px solid #dce9f6!important;border-radius:22px!important;
+ background:#fff!important;box-shadow:0 10px 28px rgba(24,67,112,.10)!important;
+}
+#sambutan .sambutan-photo{border-radius:16px!important;object-fit:cover}
+#sambutan .sambutan-content{color:#526b84}
+#sambutan .sambutan-mark{color:#2b70b4}
+/* Visi dan misi */
+#visi-misi .vm-vision{
+ border:1px solid #d5e6f6;border-radius:22px!important;
+ background:linear-gradient(120deg,#143b68,#2366a5)!important;
+ box-shadow:0 10px 24px rgba(22,65,109,.14);overflow:hidden;
+}
+#visi-misi .vm-vision-content{padding:clamp(22px,4vw,36px)!important}
+#visi-misi .vm-eyebrow{color:#d8eaff!important}
+#visi-misi .vm-vision h3,#visi-misi .vm-vision p{color:#fff!important}
+#visi-misi .vm-value{
+ border:1px solid rgba(255,255,255,.35)!important;border-radius:13px!important;
+ background:rgba(255,255,255,.13)!important;color:#fff!important;
+ transition:transform .2s ease,background .2s ease;
+}
+#visi-misi .vm-value:hover{transform:translateY(-3px);background:rgba(255,255,255,.23)!important}
+#visi-misi .vm-mission-heading{margin:30px 0 16px}
+#visi-misi .vm-mission-card{
+ height:100%;padding:17px!important;gap:13px;border:1px solid #dce9f6!important;
+ border-radius:16px!important;background:#fff!important;
+ box-shadow:0 5px 16px rgba(24,67,112,.07)!important;
+ transition:transform .25s ease,box-shadow .25s ease;
+}
+#visi-misi .vm-mission-card:hover{transform:translateY(-4px);box-shadow:0 12px 23px rgba(24,67,112,.12)!important}
+#visi-misi .vm-mission-icon{width:42px;height:42px;flex:0 0 42px;border-radius:13px;background:#e8f2ff;color:#205b98;display:grid;place-items:center}
+/* Program pendidikan */
+#akademik .row.g-4,#ekstrakurikuler .row.g-4,#galeri .row.g-4,#prestasi .row.g-4{row-gap:17px!important}
+#akademik .row.g-4>[class*="col-"],#ekstrakurikuler .row.g-4>[class*="col-"],
+#galeri .row.g-4>[class*="col-"],#prestasi .row.g-4>[class*="col-"]{display:flex}
+#akademik .info-card,#akademik .program-card{
+ width:100%;height:100%;padding:17px!important;border:1px solid #dce9f6!important;
+ border-radius:17px!important;background:#fff!important;
+ box-shadow:0 6px 18px rgba(24,67,112,.08)!important;
+ transition:transform .25s ease,box-shadow .25s ease;
+}
+#akademik .info-card:hover,#akademik .program-card:hover{transform:translateY(-5px);box-shadow:0 13px 25px rgba(24,67,112,.13)!important}
+#akademik .program-pendidikan-gallery{gap:7px!important;margin-bottom:12px!important}
+#akademik .program-pendidikan-photo{height:115px!important;border-radius:11px!important;object-fit:cover}
+#akademik .feature-icon{width:46px;height:46px;border-radius:14px;background:#e8f2ff;color:#205b98;display:grid;place-items:center;margin-bottom:12px}
+#akademik .info-card h5,#akademik .program-card h5{font-size:15px;font-weight:850;color:#183e68;margin:0 0 6px}
+#akademik .info-card p,#akademik .program-card p{font-size:12px;line-height:1.6;color:#6a7f94;margin:0}
+/* Ekstrakurikuler */
+#ekstrakurikuler .ekskul-card{
+ border:1px solid #d8e6f4!important;border-radius:15px!important;
+ box-shadow:0 6px 17px rgba(25,66,108,.09)!important;
+}
+#ekstrakurikuler .ekskul-cover{height:150px!important}
+#ekstrakurikuler .ekskul-card-body{padding:13px 15px!important}
+#ekstrakurikuler .ekskul-card-body p{font-size:11px;line-height:1.55;color:#6a7f94}
+#ekstrakurikuler .ekskul-cover-title h3{font-size:17px!important}
+/* Galeri sekolah */
+#galeri .info-card{
+ width:100%;padding:11px!important;border:1px solid #dce9f6!important;
+ border-radius:16px!important;background:#fff!important;
+ box-shadow:0 6px 17px rgba(24,67,112,.08)!important;
+ transition:transform .25s ease,box-shadow .25s ease;
+}
+#galeri .info-card:hover{transform:translateY(-4px);box-shadow:0 12px 24px rgba(24,67,112,.14)!important}
+#galeri .gallery-image{width:100%;height:155px!important;object-fit:cover;border-radius:11px!important}
+#galeri .info-card h5{font-size:13px!important;line-height:1.4;color:#183e68}
+#galeri .info-card small{font-size:10px}
+#galeri .info-card p{font-size:11px;line-height:1.5;color:#728398!important}
+/* Prestasi sekolah */
+#prestasi .news-card{
+ width:100%;overflow:hidden;border:1px solid #dce9f6!important;
+ border-radius:16px!important;background:#fff!important;
+ box-shadow:0 6px 17px rgba(24,67,112,.08)!important;
+ transition:transform .25s ease,box-shadow .25s ease;
+}
+#prestasi .news-card:hover{transform:translateY(-4px);box-shadow:0 12px 24px rgba(24,67,112,.14)!important}
+#prestasi .news-card>img,#prestasi .news-card>.d-flex{height:155px!important;object-fit:cover}
+#prestasi .news-card .card-body{padding:14px!important}
+#prestasi .news-card small{font-size:10px;color:#3976b3!important}
+#prestasi .news-card h5{font-size:14px;line-height:1.4;color:#183e68}
+#prestasi .news-card p{font-size:11px;line-height:1.55;color:#6a7f94!important}
+@media(max-width:767px){
+ #sambutan,#visi-misi,#akademik,#ekstrakurikuler,#galeri,#prestasi{padding-top:48px!important;padding-bottom:52px!important}
+ #sambutan .section-title,#visi-misi .section-title,#akademik .section-title,
+ #ekstrakurikuler .section-title,#galeri .section-title,#prestasi .section-title{font-size:26px!important}
+ #akademik .program-pendidikan-photo{height:105px!important}
+ #ekstrakurikuler .ekskul-cover{height:125px!important}
+ #galeri .gallery-image{height:135px!important}
+ #prestasi .news-card>img,#prestasi .news-card>.d-flex{height:140px!important}
+}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
