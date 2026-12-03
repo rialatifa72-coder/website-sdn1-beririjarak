@@ -2063,10 +2063,6 @@ url("guru.jpeg") center 43%/cover no-repeat}
                         <p>Tempat tumbuh, belajar, dan meraih cita-cita</p>
                     </div>
                 </div>
-                <div class="profil-floating">
-                    <i class="bi bi-stars"></i>
-                    <span>Pendidikan untuk Masa Depan</span>
-                </div>
             </div>
         </div>
 
