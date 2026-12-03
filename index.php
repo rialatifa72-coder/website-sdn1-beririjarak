@@ -2271,6 +2271,20 @@ linear-gradient(180deg,#f8fbff,#eaf3ff)!important}
  #galeri .row.g-4,#prestasi .row.g-4{grid-template-columns:1fr}
 }
 
+
+/* AKSEN BIRU HANYA DI POJOK BAWAH, TANPA GARIS */
+#galeri .info-card:after,#prestasi .news-card:after{display:none!important;content:none!important}
+#galeri,#prestasi{isolation:isolate}
+#galeri:after,#prestasi:after{
+ content:"";position:absolute;left:0;bottom:0;width:230px;height:58px;
+ background:linear-gradient(115deg,#174d87,#0e3568);
+ border-radius:0 58px 0 0;z-index:0;pointer-events:none;
+}
+#galeri .container,#prestasi .container{position:relative;z-index:1}
+@media(max-width:767px){
+ #galeri:after,#prestasi:after{width:145px;height:38px;border-radius:0 38px 0 0}
+}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
