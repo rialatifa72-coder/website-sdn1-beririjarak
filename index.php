@@ -2109,6 +2109,71 @@ linear-gradient(180deg,#f8fbff,#eaf3ff)!important}
  #fasilitas .ekskul-cover-title h3{font-size:19px!important}
 }
 
+
+/* FASILITAS SEKOLAH - KARTU RINGKAS SEPERTI REFERENSI */
+#fasilitas{
+ position:relative;isolation:isolate;overflow:hidden;padding:48px 0 62px!important;
+ background:
+  radial-gradient(circle at 8% 10%,rgba(255,255,255,.96),transparent 30%),
+  radial-gradient(circle at 90% 12%,rgba(180,218,245,.58),transparent 32%),
+  linear-gradient(145deg,#eaf5ff 0%,#f8fbff 48%,#e5f1fc 100%)!important;
+}
+#fasilitas:before{
+ content:"";position:absolute;z-index:-1;inset:auto -5% -95px;height:175px;
+ background:linear-gradient(165deg,#174d87,#0e3568 70%,#0b2b56);
+ border-radius:50% 50% 0 0/28% 28% 0 0;
+}
+#fasilitas:after{
+ content:"";position:absolute;z-index:-1;right:4%;top:42px;width:100px;height:100px;
+ background-image:radial-gradient(#8bb9e5 1.5px,transparent 1.5px);background-size:12px 12px;opacity:.55;
+}
+#fasilitas>.container{position:relative;z-index:1;max-width:1120px}
+#fasilitas .text-center.mb-5{margin-bottom:24px!important}
+#fasilitas .section-label{
+ display:inline-flex;align-items:center;padding:6px 15px!important;border:1px solid #cfe2f5;
+ background:#e5f1ff!important;color:#245b91!important;border-radius:30px;
+ font-size:10px;letter-spacing:.7px;font-weight:850;
+}
+#fasilitas .section-label:before{content:"\f1ad";font-family:"bootstrap-icons";font-size:12px;margin-right:6px}
+#fasilitas .section-title{color:#143b68!important;font-size:clamp(25px,3vw,34px)!important;font-weight:900!important;letter-spacing:-.7px;margin:9px 0 5px!important}
+#fasilitas .section-subtitle{max-width:590px;margin:0 auto!important;color:#61778e!important;font-size:12px!important}
+#fasilitas .row.g-4{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px!important;margin:0!important}
+#fasilitas .row.g-4>[class*="col-"]{width:auto!important;max-width:none!important;padding:0!important;display:flex}
+#fasilitas .ekskul-card{
+ width:100%;height:100%;display:grid!important;grid-template-columns:1fr;grid-template-rows:92px auto;
+ overflow:hidden;border:1px solid #d8e6f4!important;border-radius:14px!important;
+ background:#fff!important;box-shadow:0 5px 15px rgba(25,66,108,.10)!important;
+ transition:transform .25s ease,box-shadow .25s ease;
+}
+#fasilitas .ekskul-card:hover{transform:translateY(-4px);box-shadow:0 12px 22px rgba(25,66,108,.16)!important}
+#fasilitas .ekskul-cover{height:92px!important;min-height:92px;position:relative;overflow:hidden;background:#dceafa}
+#fasilitas .ekskul-cover img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+#fasilitas .ekskul-card:hover .ekskul-cover img{transform:scale(1.045)}
+#fasilitas .ekskul-cover-placeholder{height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#e6f1fc,#c7def4);color:#3974ad;font-size:26px}
+#fasilitas .ekskul-photo-count{position:absolute;top:7px;right:7px;left:auto;padding:4px 8px!important;border:1px solid #e7f0fa;background:rgba(255,255,255,.96)!important;color:#174b80!important;border-radius:20px;font-size:9px;font-weight:850}
+#fasilitas .ekskul-card-body{display:flex;align-items:center;gap:8px;min-height:58px;padding:8px 9px!important;background:#fff}
+#fasilitas .facility-info-icon{flex:0 0 27px;width:27px;height:27px;border-radius:9px;display:grid;place-items:center;background:#e8f2ff;color:#205b98;font-size:14px}
+#fasilitas .facility-info-text{flex:1;min-width:0;text-align:left}
+#fasilitas .facility-info-text h3{font-size:11px!important;line-height:1.2;font-weight:900;color:#183e68;margin:0 0 3px!important}
+#fasilitas .facility-info-text p{font-size:8px;line-height:1.3;color:#74869a;margin:0!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#fasilitas .ekskul-open-link{flex:0 0 19px;display:flex;align-items:center;justify-content:center;color:#1c5792;font-size:16px}
+#fasilitas .ekskul-open-link i{font-size:15px;color:#fff;background:#174e8c;border-radius:50%;padding:2px}
+#fasilitas .modal-content{border:1px solid #e1ebf6!important;border-radius:18px!important;box-shadow:0 20px 55px rgba(13,44,78,.2)}
+#fasilitas .modal-header{background:linear-gradient(110deg,#143b68,#2165a5)!important}
+@media(max-width:767px){
+ #fasilitas{padding:42px 0 58px!important}
+ #fasilitas .section-title{font-size:25px!important}
+ #fasilitas .section-subtitle{font-size:11px!important}
+ #fasilitas .row.g-4{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px!important}
+ #fasilitas .ekskul-card{grid-template-rows:82px auto}
+ #fasilitas .ekskul-cover{height:82px!important;min-height:82px}
+ #fasilitas .facility-info-text h3{font-size:10px!important}
+ #fasilitas .facility-info-text p{font-size:7px}
+}
+@media(max-width:380px){
+ #fasilitas .row.g-4{grid-template-columns:1fr}
+}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -2437,13 +2502,15 @@ linear-gradient(180deg,#f8fbff,#eaf3ff)!important}
                         <?php if ($fotoSampulFasilitas && is_file(__DIR__ . "/" . $fotoSampulFasilitas)): ?>
                             <img src="<?= aman($fotoSampulFasilitas) ?>" alt="<?= aman($fasilitas["nama_fasilitas"]) ?>" loading="lazy">
                         <?php else: ?><div class="ekskul-cover-placeholder"><i class="bi bi-building"></i></div><?php endif; ?>
-                        <div class="ekskul-cover-shade"></div>
                         <span class="ekskul-photo-count"><i class="bi bi-images me-1"></i><?= count($fasilitas["foto"]) ?> Foto</span>
-                        <div class="ekskul-cover-title"><span class="ekskul-kicker">FASILITAS SEKOLAH</span><h3><?= aman($fasilitas["nama_fasilitas"]) ?></h3></div>
                     </div>
                     <div class="ekskul-card-body">
-                        <p><?= !empty($fasilitas["deskripsi"]) ? nl2br(aman($fasilitas["deskripsi"])) : "Dokumentasi " . aman($fasilitas["nama_fasilitas"]) . "." ?></p>
-                        <span class="ekskul-open-link">Lihat fasilitas <i class="bi bi-arrow-right-circle-fill"></i></span>
+                        <div class="facility-info-icon"><i class="bi bi-building"></i></div>
+                        <div class="facility-info-text">
+                            <h3><?= aman($fasilitas["nama_fasilitas"]) ?></h3>
+                            <p><?= !empty($fasilitas["deskripsi"]) ? nl2br(aman($fasilitas["deskripsi"])) : "Dokumentasi " . aman($fasilitas["nama_fasilitas"]) . "." ?></p>
+                        </div>
+                        <span class="ekskul-open-link" aria-hidden="true"><i class="bi bi-plus-circle-fill"></i></span>
                     </div>
                 </button>
             </div>
