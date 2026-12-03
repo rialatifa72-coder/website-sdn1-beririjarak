@@ -1934,18 +1934,18 @@ url("guru.jpeg") center 43%/cover no-repeat}
 .hero{
     background-image:
       linear-gradient(90deg,
-        rgba(237,246,255,.38) 0%,
-        rgba(237,246,255,.28) 32%,
-        rgba(237,246,255,.10) 52%,
-        rgba(237,246,255,0) 74%),
+        rgba(17,42,76,.42) 0%,
+        rgba(17,42,76,.30) 27%,
+        rgba(17,42,76,.14) 48%,
+        rgba(17,42,76,0) 70%),
       url("guru.jpeg")!important;
 }
 @media(max-width:575px){
     .hero:before{
         background:linear-gradient(90deg,
-          rgba(237,246,255,.52) 0%,
-          rgba(237,246,255,.32) 55%,
-          rgba(237,246,255,.08) 100%)!important;
+          rgba(17,42,76,.38) 0%,
+          rgba(17,42,76,.24) 55%,
+          rgba(17,42,76,.08) 100%)!important;
     }
 }
 
