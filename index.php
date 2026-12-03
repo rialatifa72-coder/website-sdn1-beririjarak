@@ -1885,7 +1885,7 @@ url("guru.jpeg") center 43%/cover no-repeat}
 #guru .guru-item h5{color:#173b63;font-size:15px;font-weight:800;margin-top:15px}
 #guru .jabatan-guru{color:#6c8298;font-size:12px}
 #guru .guru-arrow{background:#245f91;color:#fff;border:0;box-shadow:0 6px 16px rgba(36,95,145,.2)}
-#galeri .gallery-image{width:100%;height:225px;object-fit:cover;border-radius:15px;transition:transform .4s ease}
+#galeri .gallery-image{width:100%;height:165px;object-fit:cover;border-radius:15px;transition:transform .4s ease}
 #galeri .info-card:hover .gallery-image{transform:scale(1.025)}
 #galeri .info-card{padding:14px!important}
 #prestasi .news-card img{height:220px;object-fit:cover;transition:transform .45s ease}
@@ -1898,7 +1898,7 @@ url("guru.jpeg") center 43%/cover no-repeat}
 @media(max-width:767px){
 #visi-misi,#akademik,#ekstrakurikuler,#guru,#galeri,#prestasi{padding:62px 0}
 #visi-misi .section-title,#akademik .section-title,#ekstrakurikuler .section-title,#guru .section-title,#galeri .section-title,#prestasi .section-title{font-size:27px}
-#galeri .gallery-image{height:205px}
+#galeri .gallery-image{height:150px}
 #prestasi .news-card img{height:205px}
 }
 
