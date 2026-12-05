@@ -2434,6 +2434,12 @@ linear-gradient(180deg,#f8fbff,#eaf3ff)!important}
  .quick-menu-card small{font-size:12px!important}
 }
 
+
+/* LIMA KARTU MENU UTAMA TANPA TOMBOL LIHAT SEMUA */
+.quick-menu-grid{grid-template-columns:repeat(5,minmax(0,1fr))!important}
+@media(max-width:1100px){.quick-menu-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(max-width:575px){.quick-menu-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -2557,7 +2563,6 @@ linear-gradient(180deg,#f8fbff,#eaf3ff)!important}
         <a class="quick-menu-card" href="#prestasi"><span class="quick-menu-icon icon-gold"><i class="bi bi-trophy-fill"></i></span><strong>Prestasi Sekolah</strong><small>Meraih prestasi di berbagai bidang</small></a>
         <a class="quick-menu-card" href="#media-pembelajaran"><span class="quick-menu-icon icon-teal"><i class="bi bi-book-half"></i></span><strong>Media Pembelajaran</strong><small>Akses belajar digital yang interaktif</small></a>
         <a class="quick-menu-card" href="#fasilitas"><span class="quick-menu-icon icon-gold"><i class="bi bi-building-fill"></i></span><strong>Fasilitas Sekolah</strong><small>Sarana lengkap untuk mendukung belajar</small></a>
-        <a class="quick-menu-more" href="#akademik">Lihat Semua <i class="bi bi-arrow-right"></i></a>
     </div>
 </div>
 </section>
