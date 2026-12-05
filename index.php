@@ -2369,6 +2369,16 @@ linear-gradient(180deg,#f8fbff,#eaf3ff)!important}
  #fasilitas .modal-body .foto-fasilitas-modal{height:230px!important}
 }
 
+
+/* Modal fasilitas dirender di luar section, jadi atur secara global */
+.modal{z-index:1090}
+.modal-backdrop{z-index:1080}
+#fasilitas ~ .modal .modal-header .btn-close{
+ position:relative;z-index:20;pointer-events:auto;cursor:pointer;
+ width:42px;height:42px;padding:12px;border-radius:50%;
+ background-color:rgba(255,255,255,.22);opacity:1;
+}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -3314,6 +3324,26 @@ vmValueButtons.forEach(button => {
 });
 
 geserGuru(0);
+
+/* Perbaikan tombol tutup modal fasilitas: event global agar selalu tertangkap */
+document.addEventListener("click", function (event) {
+    const tombolTutup = event.target.closest(".modal .btn-close[data-bs-dismiss='modal']");
+    if (!tombolTutup) return;
+    const modalElement = tombolTutup.closest(".modal");
+    if (!modalElement) return;
+    event.preventDefault();
+    event.stopPropagation();
+    if (window.bootstrap && bootstrap.Modal) {
+        bootstrap.Modal.getOrCreateInstance(modalElement).hide();
+    } else {
+        modalElement.classList.remove("show");
+        modalElement.style.display = "none";
+        modalElement.setAttribute("aria-hidden", "true");
+        document.body.classList.remove("modal-open");
+        document.querySelectorAll(".modal-backdrop").forEach(backdrop => backdrop.remove());
+    }
+}, true);
+
 </script>
 
 <!-- MODAL PERBESAR FOTO KEPALA SEKOLAH -->
@@ -3328,5 +3358,5 @@ geserGuru(0);
     </div>
 </div>
 
-\n// Pastikan tombol X pada modal fasilitas menutup jendela saat ditekan.\ndocument.querySelectorAll("#fasilitas .modal .btn-close").forEach(function (tombolTutup) {\n    tombolTutup.addEventListener("click", function () {\n        const modalElement = tombolTutup.closest(".modal");\n        if (modalElement && window.bootstrap && bootstrap.Modal) {\n            bootstrap.Modal.getOrCreateInstance(modalElement).hide();\n        }\n    });\n});\n</body>
+</body>
 </html>
