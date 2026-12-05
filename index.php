@@ -2344,6 +2344,31 @@ linear-gradient(180deg,#f8fbff,#eaf3ff)!important}
 #guru .guru-item h5{color:#173b63!important}
 #guru .guru-item .jabatan-guru{color:#66829d!important}
 
+
+/* FOTO MODAL FASILITAS LEBIH BESAR DAN TOMBOL TUTUP MUDAH DIKLIK */
+#fasilitas .modal{z-index:1090}
+#fasilitas .modal-backdrop{z-index:1080}
+#fasilitas .modal-dialog{max-width:1120px}
+#fasilitas .modal-content{overflow:visible!important}
+#fasilitas .modal-header{position:relative;z-index:3;min-height:76px}
+#fasilitas .modal-header .btn-close{
+ width:38px;height:38px;padding:10px;margin-left:18px;
+ border-radius:50%;background-color:rgba(255,255,255,.2);
+ opacity:1;filter:invert(1);position:relative;z-index:5;
+ cursor:pointer;pointer-events:auto;
+}
+#fasilitas .modal-header .btn-close:hover{background-color:rgba(255,255,255,.35)}
+#fasilitas .modal-body{padding:24px!important}
+#fasilitas .modal-body .foto-fasilitas-modal{
+ width:100%;height:320px!important;max-height:none;object-fit:contain!important;
+ background:#edf3f9;border-radius:14px!important;display:block;
+}
+@media(max-width:767px){
+ #fasilitas .modal-dialog{margin:12px}
+ #fasilitas .modal-body{padding:14px!important}
+ #fasilitas .modal-body .foto-fasilitas-modal{height:230px!important}
+}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -2695,7 +2720,7 @@ linear-gradient(180deg,#f8fbff,#eaf3ff)!important}
                         <div class="row g-3">
                             <?php $jumlahFotoFasilitasValid = 0; foreach ($fasilitas["foto"] as $fotoFasilitas): ?>
                                 <?php if (!empty($fotoFasilitas) && is_file(__DIR__ . "/" . $fotoFasilitas)): $jumlahFotoFasilitasValid++; ?>
-                                <div class="col-sm-6 col-lg-4"><img src="<?= aman($fotoFasilitas) ?>" alt="Foto <?= aman($fasilitas["nama_fasilitas"]) ?>" class="w-100 rounded-3 shadow-sm" style="height:230px;object-fit:cover" loading="lazy"></div>
+                                <div class="col-sm-6 col-lg-6"><img src="<?= aman($fotoFasilitas) ?>" alt="Foto <?= aman($fasilitas["nama_fasilitas"]) ?>" class="w-100 rounded-3 shadow-sm foto-fasilitas-modal" loading="lazy"></div>
                                 <?php endif; ?>
                             <?php endforeach; ?>
                             <?php if ($jumlahFotoFasilitasValid === 0): ?><div class="col-12 text-center py-4"><i class="bi bi-camera text-primary" style="font-size:2.5rem"></i><p class="text-secondary mt-2 mb-0">Foto fasilitas belum tersedia.</p></div><?php endif; ?>
@@ -3303,5 +3328,5 @@ geserGuru(0);
     </div>
 </div>
 
-</body>
+\n// Pastikan tombol X pada modal fasilitas menutup jendela saat ditekan.\ndocument.querySelectorAll("#fasilitas .modal .btn-close").forEach(function (tombolTutup) {\n    tombolTutup.addEventListener("click", function () {\n        const modalElement = tombolTutup.closest(".modal");\n        if (modalElement && window.bootstrap && bootstrap.Modal) {\n            bootstrap.Modal.getOrCreateInstance(modalElement).hide();\n        }\n    });\n});\n</body>
 </html>
