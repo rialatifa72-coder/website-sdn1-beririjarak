@@ -2440,6 +2440,42 @@ linear-gradient(180deg,#f8fbff,#eaf3ff)!important}
 @media(max-width:1100px){.quick-menu-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
 @media(max-width:575px){.quick-menu-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 
+
+/* TOMBOL LOGIN NAVBAR: MODEL PILL HORIZONTAL */
+.navbar .nav-item a[href="login.php"].btn{
+ display:inline-flex!important;
+ flex-direction:row!important;
+ align-items:center!important;
+ justify-content:center!important;
+ gap:9px!important;
+ min-width:112px;
+ min-height:44px;
+ padding:10px 21px!important;
+ margin-top:0!important;
+ border:0!important;
+ border-radius:999px!important;
+ background:linear-gradient(135deg,#1769d2 0%,#0d4388 100%)!important;
+ color:#fff!important;
+ font-size:14px!important;
+ font-weight:700!important;
+ line-height:1!important;
+ box-shadow:0 5px 14px rgba(23,85,157,.20);
+ transition:transform .2s ease,box-shadow .2s ease,background .2s ease;
+}
+.navbar .nav-item a[href="login.php"].btn i{
+ font-size:16px!important;
+ margin:0!important;
+ line-height:1!important;
+}
+.navbar .nav-item a[href="login.php"].btn:hover{
+ transform:translateY(-2px);
+ box-shadow:0 8px 18px rgba(23,85,157,.28);
+ background:linear-gradient(135deg,#0d58b5 0%,#092f65 100%)!important;
+}
+@media(max-width:991px){
+ .navbar .nav-item a[href="login.php"].btn{margin:10px 0 4px!important;width:auto}
+}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
