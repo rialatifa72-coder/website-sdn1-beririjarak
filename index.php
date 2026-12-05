@@ -2398,6 +2398,42 @@ linear-gradient(180deg,#f8fbff,#eaf3ff)!important}
  #guru .guru-item .guru-foto-placeholder{height:340px!important;min-height:340px}
 }
 
+
+/* PERBESAR KARTU PROGRAM PENDIDIKAN DI BERANDA */
+.quick-menu-section{padding-top:24px!important;padding-bottom:72px!important}
+.quick-menu-section .container{max-width:1380px!important}
+.quick-menu-heading h2{font-size:36px!important}
+.quick-menu-subtitle{font-size:16px!important;margin:8px 0 30px!important}
+.quick-menu-grid{
+ grid-template-columns:repeat(6,minmax(0,1fr))!important;
+ gap:18px!important;max-width:100%!important
+}
+.quick-menu-card{
+ min-height:210px!important;padding:20px 15px!important;
+ gap:12px!important;border-radius:24px!important
+}
+.quick-menu-icon{
+ width:72px!important;height:72px!important;
+ font-size:40px!important;flex:0 0 72px
+}
+.quick-menu-card strong{font-size:17px!important;line-height:1.3!important}
+.quick-menu-card small{font-size:14px!important;line-height:1.55!important}
+.quick-menu-more{font-size:15px!important;padding:16px 24px!important}
+@media(max-width:1100px){
+ .quick-menu-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+ .quick-menu-card{min-height:195px!important}
+}
+@media(max-width:575px){
+ .quick-menu-section{padding:22px 0 46px!important}
+ .quick-menu-heading h2{font-size:25px!important}
+ .quick-menu-subtitle{font-size:13px!important;margin-bottom:20px!important}
+ .quick-menu-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+ .quick-menu-card{min-height:170px!important;padding:15px 10px!important}
+ .quick-menu-icon{width:58px!important;height:58px!important;flex-basis:58px;font-size:32px!important}
+ .quick-menu-card strong{font-size:14px!important}
+ .quick-menu-card small{font-size:12px!important}
+}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
