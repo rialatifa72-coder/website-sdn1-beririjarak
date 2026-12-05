@@ -2379,6 +2379,25 @@ linear-gradient(180deg,#f8fbff,#eaf3ff)!important}
  background-color:rgba(255,255,255,.22);opacity:1;
 }
 
+
+/* PERBESAR FOTO GURU */
+#guru .guru-item img,
+#guru .guru-item .guru-foto-placeholder{
+ width:100%!important;
+ height:350px!important;
+ min-height:350px;
+ object-fit:cover!important;
+ object-position:center top;
+}
+@media(max-width:991px){
+ #guru .guru-item img,
+ #guru .guru-item .guru-foto-placeholder{height:320px!important;min-height:320px}
+}
+@media(max-width:575px){
+ #guru .guru-item img,
+ #guru .guru-item .guru-foto-placeholder{height:340px!important;min-height:340px}
+}
+
 </style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
