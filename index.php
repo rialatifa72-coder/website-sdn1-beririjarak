@@ -2436,7 +2436,7 @@ linear-gradient(180deg,#f8fbff,#eaf3ff)!important}
 
 
 /* LIMA KARTU MENU UTAMA TANPA TOMBOL LIHAT SEMUA */
-.quick-menu-grid{grid-template-columns:repeat(5,minmax(0,1fr))!important}
+.quick-menu-grid{grid-template-columns:repeat(6,minmax(0,1fr))!important}
 @media(max-width:1100px){.quick-menu-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
 @media(max-width:575px){.quick-menu-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 
@@ -2561,6 +2561,7 @@ linear-gradient(180deg,#f8fbff,#eaf3ff)!important}
         <a class="quick-menu-card" href="#akademik"><span class="quick-menu-icon"><i class="bi bi-mortarboard-fill"></i></span><strong>Pembelajaran<br>di Kelas</strong><small>Pembelajaran aktif dan menyenangkan</small></a>
         <a class="quick-menu-card" href="#ekstrakurikuler"><span class="quick-menu-icon icon-gold"><i class="bi bi-palette-fill"></i></span><strong>Ekstrakurikuler</strong><small>Mengembangkan bakat dan minat siswa</small></a>
         <a class="quick-menu-card" href="#prestasi"><span class="quick-menu-icon icon-gold"><i class="bi bi-trophy-fill"></i></span><strong>Prestasi Sekolah</strong><small>Meraih prestasi di berbagai bidang</small></a>
+        <a class="quick-menu-card" href="#galeri"><span class="quick-menu-icon"><i class="bi bi-images"></i></span><strong>Galeri Sekolah</strong><small>Dokumentasi kegiatan dan aktivitas sekolah</small></a>
         <a class="quick-menu-card" href="#media-pembelajaran"><span class="quick-menu-icon icon-teal"><i class="bi bi-book-half"></i></span><strong>Media Pembelajaran</strong><small>Akses belajar digital yang interaktif</small></a>
         <a class="quick-menu-card" href="#fasilitas"><span class="quick-menu-icon icon-gold"><i class="bi bi-building-fill"></i></span><strong>Fasilitas Sekolah</strong><small>Sarana lengkap untuk mendukung belajar</small></a>
     </div>
